@@ -548,7 +548,6 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 
 | Tool | Description |
 |---|---|
-
 | [OAmcache](https://github.com/owlsecx/OAmcache) | OAmcache: Amcache forensics and registry hive parser |
 | [OAMSIChk](https://github.com/owlsecx/OAMSIChk) | OAMSIChk: offline AMSI/ETW defense-evasion detector (blue team) |
 | [OCronGen](https://github.com/owlsecx/OCronGen) | OCronGen is a crontab studio that builds, explains and validates cron expressions, previews next runs, lints… |
