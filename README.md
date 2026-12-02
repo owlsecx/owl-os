@@ -536,6 +536,8 @@ release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
 So far I have opened **54 tools**: **41 written in Go** and **13 written in Python**.
+Before that, I had already published **10 Python (Scapy-based) tools** as single-file
+source under the **GNU GPL-2.0**. That makes **64 OwlSec tools** with their source public today.
 
 > 📅 **On 1 January 2027, every OwlSec tool will be open source.**
 > Until then I keep opening them in batches, and this list grows with each one.
@@ -610,6 +612,23 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OSQL](https://github.com/owlsecx/OSQL) | SQL injection scanner for authorised testing |
 | [OVolatile](https://github.com/owlsecx/OVolatile) | Interactive Volatility 3 front-end for memory forensics |
 
+### Python, Scapy-based (10) — GPL-2.0
+
+Published earlier as single-file source. They will get the same multi-file layout later.
+
+| Tool | Description |
+|---|---|
+| [OARPX](https://github.com/owlsecx/OARPX) | ARP spoof / MITM and DNS spoof suite |
+| [OCtopus](https://github.com/owlsecx/OCtopus) | Traffic dissector and credential hunter |
+| [ONetwatch](https://github.com/owlsecx/ONetwatch) | Network MITM, ARP and packet sentinel for live LAN monitoring |
+| [OPoison](https://github.com/owlsecx/OPoison) | ARP spoof and MITM detection engine |
+| [Orbit](https://github.com/owlsecx/Orbit) | Strategic network reconnaissance |
+| [ORouteX](https://github.com/owlsecx/ORouteX) | Routing protocol attack suite |
+| [OSniffer](https://github.com/owlsecx/OSniffer) | Defensive network monitor for DNS/HTTP/TLS/SSH with scan detection |
+| [OSurge](https://github.com/owlsecx/OSurge) | ICMP / TCP / UDP crafting, traceroute and firewall rule validation |
+| [OTraceX](https://github.com/owlsecx/OTraceX) | TCP session-based traceroute through firewalls |
+| [OVector](https://github.com/owlsecx/OVector) | Host discovery, DNS recon, NDP and traffic analysis |
+
 ---
 
 ## Legal / Responsible use
@@ -671,7 +690,7 @@ source code has been altered.
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
 | 54 OwlSec tools I have opened so far (41 Go, 13 Python) | **GPL-3.0** — full source published |
-| 11 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
+| 10 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **All rights reserved** for now — distributed as pre-built executables; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
 
