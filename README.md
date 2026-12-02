@@ -535,14 +535,30 @@ sudo apt update && sudo apt install owl-system
 
 ---
 
-### Open Source — Go (39)
+## 🔓 Open Source — my progress
 
-These 39 tools are published under the **GNU GPL-3.0** with their complete
-source code in each repository. They are written in Go and have **no
-third-party dependencies** — only the Go standard library.
+I am opening the source code of my OwlSec tools one by one. Each one I open gets
+its complete source published in its own repository under the **GNU GPL-3.0**,
+split into a clean multi-file project, with a prebuilt binary in its **v1.0**
+release. I wrote these tools myself and I want anyone to be able to read them,
+build them and audit them.
+
+So far I have opened **54 tools**: **41 written in Go** and **13 written in Python**.
+
+> 📅 **On 1 January 2027, every OwlSec tool will be open source.**
+> Until then I keep opening them in batches, and this list grows with each one.
+
+— Khaled.s.Haddad
+
+### Go (41)
+
+Written in Go with **no third-party dependencies** — only the Go standard library.
 
 | Tool | Description |
 |---|---|
+
+| [OAmcache](https://github.com/owlsecx/OAmcache) | OAmcache: Amcache forensics and registry hive parser |
+| [OAMSIChk](https://github.com/owlsecx/OAMSIChk) | OAMSIChk: offline AMSI/ETW defense-evasion detector (blue team) |
 | [OCronGen](https://github.com/owlsecx/OCronGen) | OCronGen is a crontab studio that builds, explains and validates cron expressions, previews next runs, lints… |
 | [OCVSS](https://github.com/owlsecx/OCVSS) | OCVSS: CVSS 3.1/4.0 Calculator |
 | [ODeauth](https://github.com/owlsecx/ODeauth) | ODeauth: 802.11 Deauth/Disassoc Analyzer |
@@ -582,6 +598,26 @@ third-party dependencies** — only the Go standard library.
 | [OTOTP](https://github.com/owlsecx/OTOTP) | OTOTP: TOTP/HOTP 2FA code generator and validator |
 | [OTreeMap](https://github.com/owlsecx/OTreeMap) | OTreeMap: Disk Usage Treemap Analyzer |
 | [OUACBypass](https://github.com/owlsecx/OUACBypass) | OUACBypass: UAC Bypass Technique Catalog |
+
+### Python (13)
+
+Each one is split into a proper Python package with a `pyproject.toml`.
+
+| Tool | Description |
+|---|---|
+| [OAD](https://github.com/owlsecx/OAD) | Offline Active Directory auditor for BloodHound, LDIF and CSV exports |
+| [OAlchemy](https://github.com/owlsecx/OAlchemy) | Identify unknown data, then hash, encode, convert and analyze it |
+| [OAlias](https://github.com/owlsecx/OAlias) | Reproducible fake-identity generator for authorised testing and QA data |
+| [OAnalyze](https://github.com/owlsecx/OAnalyze) | Advanced cryptanalysis suite (classical ciphers, hashes, entropy) |
+| [OAnsibleX](https://github.com/owlsecx/OAnsibleX) | Offline Ansible playbook / role / inventory security linter |
+| [OApiScan](https://github.com/owlsecx/OApiScan) | REST / GraphQL API security auditor (OpenAPI, OWASP API Top 10) |
+| [OBurrow](https://github.com/owlsecx/OBurrow) | Interactive Local File Inclusion (LFI) hunter |
+| [OCrack](https://github.com/owlsecx/OCrack) | Hash and password cracker — dictionary, mask, hybrid, Markov and rules |
+| [ODecipher](https://github.com/owlsecx/ODecipher) | Text sleuth and cryptanalysis workbench — 38 operations |
+| [OGiteaX](https://github.com/owlsecx/OGiteaX) | Gitea / Forgejo configuration security auditor — 105 rules |
+| [OSpecter](https://github.com/owlsecx/OSpecter) | Tactical port scanner with fingerprinting, OS detection and TLS audit |
+| [OSQL](https://github.com/owlsecx/OSQL) | SQL injection scanner for authorised testing |
+| [OVolatile](https://github.com/owlsecx/OVolatile) | Interactive Volatility 3 front-end for memory forensics |
 
 ---
 
@@ -643,9 +679,9 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 39 OwlSec tools (Go) | **GPL-3.0** — full source published |
+| 54 OwlSec tools I have opened so far (41 Go, 13 Python) | **GPL-3.0** — full source published |
 | 11 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
-| Remaining OwlSec tools | **Proprietary** — distributed as pre-built executables; source not published |
+| Remaining OwlSec tools | **Proprietary** for now — distributed as pre-built executables; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
 
 Each tool states its own licence in its own repository at
