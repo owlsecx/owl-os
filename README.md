@@ -535,9 +535,9 @@ split into a clean multi-file project, with a prebuilt binary in its **v1.0**
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-So far I have opened **88 tools**: **54 written in Go** and **34 written in Python**.
+So far I have opened **91 tools**: **54 written in Go** and **37 written in Python**.
 Before that, I had already published **9 Python (Scapy-based) tools** as single-file
-source under the **GNU GPL-2.0**. That makes **97 OwlSec tools** with their source public today.
+source under the **GNU GPL-2.0**. That makes **100 OwlSec tools** with their source public today.
 
 > 📅 **On 1 January 2027, every OwlSec tool will be open source.**
 > Until then I keep opening them in batches, and this list grows with each one.
@@ -605,7 +605,7 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OTreeMap](https://github.com/owlsecx/OTreeMap) | OTreeMap: Disk Usage Treemap Analyzer |
 | [OUACBypass](https://github.com/owlsecx/OUACBypass) | OUACBypass: UAC Bypass Technique Catalog |
 
-### Python (34)
+### Python (37)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -722,7 +722,7 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 88 OwlSec tools I have opened so far (54 Go, 34 Python) | **GPL-3.0** — full source published |
+| 91 OwlSec tools I have opened so far (54 Go, 37 Python) | **GPL-3.0** — full source published |
 | 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **All rights reserved** for now — distributed as pre-built executables; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
