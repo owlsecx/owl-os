@@ -535,9 +535,9 @@ split into a clean multi-file project, with a prebuilt binary in its **v1.0**
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-So far I have opened **67 tools**: **54 written in Go** and **13 written in Python**.
-Before that, I had already published **10 Python (Scapy-based) tools** as single-file
-source under the **GNU GPL-2.0**. That makes **77 OwlSec tools** with their source public today.
+So far I have opened **88 tools**: **54 written in Go** and **34 written in Python**.
+Before that, I had already published **9 Python (Scapy-based) tools** as single-file
+source under the **GNU GPL-2.0**. That makes **97 OwlSec tools** with their source public today.
 
 > 📅 **On 1 January 2027, every OwlSec tool will be open source.**
 > Until then I keep opening them in batches, and this list grows with each one.
@@ -605,7 +605,7 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OTreeMap](https://github.com/owlsecx/OTreeMap) | OTreeMap: Disk Usage Treemap Analyzer |
 | [OUACBypass](https://github.com/owlsecx/OUACBypass) | OUACBypass: UAC Bypass Technique Catalog |
 
-### Python (13)
+### Python (34)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -617,7 +617,28 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OAnalyze](https://github.com/owlsecx/OAnalyze) | Advanced cryptanalysis suite (classical ciphers, hashes, entropy) |
 | [OAnsibleX](https://github.com/owlsecx/OAnsibleX) | Offline Ansible playbook / role / inventory security linter |
 | [OApiScan](https://github.com/owlsecx/OApiScan) | REST / GraphQL API security auditor (OpenAPI, OWASP API Top 10) |
+| [OApkscan](https://github.com/owlsecx/OApkscan) | APK / IPA / AAB static analysis engine — permissions, secrets, malware, C2 |
+| [OAppArmor](https://github.com/owlsecx/OAppArmor) | AppArmor profile and policy security auditor |
+| [OArgoX](https://github.com/owlsecx/OArgoX) | Offline, read-only security auditor for Argo CD and Flux CD GitOps manifests |
+| [OArmor](https://github.com/owlsecx/OArmor) | ARP packet crafter and network prober |
+| [OARPX](https://github.com/owlsecx/OARPX) | ARP spoof / MITM and DNS spoof suite with recon and live LAN monitor |
+| [OAttack](https://github.com/owlsecx/OAttack) | All-in-one recon, vuln scan, password audit and web fingerprinting toolkit |
+| [OAuditd](https://github.com/owlsecx/OAuditd) | Linux auditd configuration auditor — CIS / STIG coverage and rule grading |
+| [OAuthX](https://github.com/owlsecx/OAuthX) | OAuth 2.0 / OIDC provider and client security auditor |
+| [OBindX](https://github.com/owlsecx/OBindX) | DNS server configuration auditor — BIND, PowerDNS, Unbound, Knot |
+| [OBinwalk](https://github.com/owlsecx/OBinwalk) | Firmware and binary analysis — signatures, entropy, carving, IOC |
+| [OBiopsy](https://github.com/owlsecx/OBiopsy) | File forensics and triage — identity, entropy, strings, PE / ELF, artifacts |
+| [OBlast](https://github.com/owlsecx/OBlast) | Injection fuzzer — GET / POST / header vectors, blind detection, WAF bypass |
+| [OBLE](https://github.com/owlsecx/OBLE) | Bluetooth Low Energy scanner and risk grader (GATT, OUI, vuln classes) |
+| [Oblivion](https://github.com/owlsecx/Oblivion) | Real-time endpoint behaviour detection, quarantine and integrity baseline |
+| [OBootX](https://github.com/owlsecx/OBootX) | Linux boot chain auditor — GRUB2, systemd-boot, Secure Boot, initramfs |
+| [OBreak](https://github.com/owlsecx/OBreak) | HTTP login brute-forcer with success / failure detection and CSRF refresh |
 | [OBurrow](https://github.com/owlsecx/OBurrow) | Interactive Local File Inclusion (LFI) hunter |
+| [OCapAudit](https://github.com/owlsecx/OCapAudit) | Linux capabilities auditor — getcap, setuid / setgid, ambient caps |
+| [OCarve](https://github.com/owlsecx/OCarve) | File carver for disk images, memory dumps and captures by signature |
+| [OCassandraX](https://github.com/owlsecx/OCassandraX) | NoSQL security auditor — Cassandra, ScyllaDB, CouchDB, Memcached |
+| [OCephX](https://github.com/owlsecx/OCephX) | Ceph cluster security auditor — cephx, msgr2, keyrings, RGW, CephFS |
+| [OCertMonitor](https://github.com/owlsecx/OCertMonitor) | Certificate Transparency monitor — typosquatting and homograph detection |
 | [OCrack](https://github.com/owlsecx/OCrack) | Hash and password cracker — dictionary, mask, hybrid, Markov and rules |
 | [ODecipher](https://github.com/owlsecx/ODecipher) | Text sleuth and cryptanalysis workbench — 38 operations |
 | [OGiteaX](https://github.com/owlsecx/OGiteaX) | Gitea / Forgejo configuration security auditor — 105 rules |
@@ -625,13 +646,12 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OSQL](https://github.com/owlsecx/OSQL) | SQL injection scanner for authorised testing |
 | [OVolatile](https://github.com/owlsecx/OVolatile) | Interactive Volatility 3 front-end for memory forensics |
 
-### Python, Scapy-based (10) — GPL-2.0
+### Python, Scapy-based (9) — GPL-2.0
 
 Published earlier as single-file source. They will get the same multi-file layout later.
 
 | Tool | Description |
 |---|---|
-| [OARPX](https://github.com/owlsecx/OARPX) | ARP spoof / MITM and DNS spoof suite |
 | [OCtopus](https://github.com/owlsecx/OCtopus) | Traffic dissector and credential hunter |
 | [ONetwatch](https://github.com/owlsecx/ONetwatch) | Network MITM, ARP and packet sentinel for live LAN monitoring |
 | [OPoison](https://github.com/owlsecx/OPoison) | ARP spoof and MITM detection engine |
@@ -702,8 +722,8 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 67 OwlSec tools I have opened so far (54 Go, 13 Python) | **GPL-3.0** — full source published |
-| 10 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
+| 88 OwlSec tools I have opened so far (54 Go, 34 Python) | **GPL-3.0** — full source published |
+| 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **All rights reserved** for now — distributed as pre-built executables; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
 
