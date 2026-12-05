@@ -639,6 +639,9 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OCassandraX](https://github.com/owlsecx/OCassandraX) | NoSQL security auditor — Cassandra, ScyllaDB, CouchDB, Memcached |
 | [OCephX](https://github.com/owlsecx/OCephX) | Ceph cluster security auditor — cephx, msgr2, keyrings, RGW, CephFS |
 | [OCertMonitor](https://github.com/owlsecx/OCertMonitor) | Certificate Transparency monitor — typosquatting and homograph detection |
+| [OCertX](https://github.com/owlsecx/OCertX) | X.509 certificate inspector — live TLS, chain, expiry, OCSP and SPKI pins |
+| [OChain](https://github.com/owlsecx/OChain) | Safe propagation-path and host BAS engine with MITRE ATT&CK mapping |
+| [OCipher](https://github.com/owlsecx/OCipher) | Classical cipher toolkit — Caesar, Vigenère, Playfair, XOR and auto-detect |
 | [OCrack](https://github.com/owlsecx/OCrack) | Hash and password cracker — dictionary, mask, hybrid, Markov and rules |
 | [ODecipher](https://github.com/owlsecx/ODecipher) | Text sleuth and cryptanalysis workbench — 38 operations |
 | [OGiteaX](https://github.com/owlsecx/OGiteaX) | Gitea / Forgejo configuration security auditor — 105 rules |
