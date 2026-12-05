@@ -535,16 +535,16 @@ split into a clean multi-file project, with a prebuilt binary in its **v1.0**
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-So far I have opened **54 tools**: **41 written in Go** and **13 written in Python**.
+So far I have opened **67 tools**: **54 written in Go** and **13 written in Python**.
 Before that, I had already published **10 Python (Scapy-based) tools** as single-file
-source under the **GNU GPL-2.0**. That makes **64 OwlSec tools** with their source public today.
+source under the **GNU GPL-2.0**. That makes **77 OwlSec tools** with their source public today.
 
 > 📅 **On 1 January 2027, every OwlSec tool will be open source.**
 > Until then I keep opening them in batches, and this list grows with each one.
 
 — Khaled.s.Haddad
 
-### Go (41)
+### Go (54)
 
 Written in Go with **no third-party dependencies** — only the Go standard library.
 
@@ -552,6 +552,19 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 |---|---|
 | [OAmcache](https://github.com/owlsecx/OAmcache) | OAmcache: Amcache forensics and registry hive parser |
 | [OAMSIChk](https://github.com/owlsecx/OAMSIChk) | OAMSIChk: offline AMSI/ETW defense-evasion detector (blue team) |
+| [OAppArmorGen](https://github.com/owlsecx/OAppArmorGen) | OAppArmorGen: AppArmor profile generator and linter |
+| [OASN1](https://github.com/owlsecx/OASN1) | OASN1: ASN.1 / DER / BER / X.509 decoder lab |
+| [OBaseConv](https://github.com/owlsecx/OBaseConv) | OBaseConv: base converter and encoding lab (bases, codecs, recipes) |
+| [OBeacon](https://github.com/owlsecx/OBeacon) | OBeacon: C2 beacon hunter — connection interval analysis |
+| [OBeaconFlood](https://github.com/owlsecx/OBeaconFlood) | OBeaconFlood: rogue beacon / SSID frame lab (offline pcap) |
+| [OBGP](https://github.com/owlsecx/OBGP) | OBGP: offline BGP route and RPKI/ROA analyzer |
+| [OBLEScan](https://github.com/owlsecx/OBLEScan) | OBLEScan: Bluetooth LE scanner / enumerator (offline captures) |
+| [OBloodMap](https://github.com/owlsecx/OBloodMap) | OBloodMap: Active Directory attack-path mapper (offline BloodHound) |
+| [OBTClassic](https://github.com/owlsecx/OBTClassic) | OBTClassic: Bluetooth Classic (BR/EDR) recon (offline captures) |
+| [OByteForge](https://github.com/owlsecx/OByteForge) | OByteForge: hex inspector, editor and binary workbench |
+| [OC2](https://github.com/owlsecx/OC2) | OC2: command-and-control framework detector (offline) |
+| [OCANBus](https://github.com/owlsecx/OCANBus) | OCANBus: CAN bus capture and analysis lab |
+| [OCaps](https://github.com/owlsecx/OCaps) | OCaps: Linux capabilities auditor |
 | [OCronGen](https://github.com/owlsecx/OCronGen) | OCronGen is a crontab studio that builds, explains and validates cron expressions, previews next runs, lints… |
 | [OCVSS](https://github.com/owlsecx/OCVSS) | OCVSS: CVSS 3.1/4.0 Calculator |
 | [ODeauth](https://github.com/owlsecx/ODeauth) | ODeauth: 802.11 Deauth/Disassoc Analyzer |
@@ -689,7 +702,7 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 54 OwlSec tools I have opened so far (41 Go, 13 Python) | **GPL-3.0** — full source published |
+| 67 OwlSec tools I have opened so far (54 Go, 13 Python) | **GPL-3.0** — full source published |
 | 10 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **All rights reserved** for now — distributed as pre-built executables; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
