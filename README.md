@@ -196,7 +196,7 @@ sudo apt update && sudo apt install owl-system
 | Tool | Description |
 | --- | --- |
 | [OApkscan](https://github.com/owlsecx/OApkscan) | APK / IPA Static Analysis Engine v2.0 covering Permissions , Secrets , Malware , Obfuscation , Certs , Entropy. |
-| [OATTACK](https://github.com/owlsecx/OATTACK) | Pentest Toolkit for authorized security testing and analysis. |
+| [OAttack](https://github.com/owlsecx/OAttack) | Pentest Toolkit for authorized security testing and analysis. |
 | [OBinScope](https://github.com/owlsecx/OBinScope) | Static Executable Triage Analyzer for authorized security testing and analysis. |
 | [OGet](https://github.com/owlsecx/OGet) | Secure Multi-File Downloader for authorized security testing and analysis. |
 
