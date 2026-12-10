@@ -45,8 +45,9 @@ Last updated: 2026-11-25
 
 **Closed**
 
-- The remaining OwlSec tools written by Owlsec LLC are all rights reserved. They are
-  distributed as pre-built executables; their source code is not published.
+- The remaining OwlSec tools written by Owlsec LLC are being opened in batches.
+  Until then they are distributed as pre-built executables. Every OwlSec tool
+  will have its source published by 1 January 2027.
 - Reason: they represent three years of original development and are the
   commercial basis of the project.
 
