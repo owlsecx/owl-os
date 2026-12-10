@@ -535,16 +535,17 @@ split into a clean multi-file project, with a prebuilt binary in its **v1.0**
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-So far I have opened **91 tools**: **54 written in Go** and **37 written in Python**.
-Before that, I had already published **9 Python (Scapy-based) tools** as single-file
-source under the **GNU GPL-2.0**. That makes **100 OwlSec tools** with their source public today.
+**119 OwlSec tools** have their source published today: **110 under the GNU GPL-3.0**
+(**57 written in Go** and **53 written in Python**), opened one by one, and
+**9 Python (Scapy-based) tools** published earlier as single-file source under the
+**GNU GPL-2.0**.
 
 > 📅 **On 1 January 2027, every OwlSec tool will be open source.**
 > Until then I keep opening them in batches, and this list grows with each one.
 
 — Khaled.s.Haddad
 
-### Go (54)
+### Go (57)
 
 Written in Go with **no third-party dependencies** — only the Go standard library.
 
@@ -604,8 +605,11 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OTOTP](https://github.com/owlsecx/OTOTP) | OTOTP: TOTP/HOTP 2FA code generator and validator |
 | [OTreeMap](https://github.com/owlsecx/OTreeMap) | OTreeMap: Disk Usage Treemap Analyzer |
 | [OUACBypass](https://github.com/owlsecx/OUACBypass) | OUACBypass: UAC Bypass Technique Catalog |
+| [OConns](https://github.com/owlsecx/OConns) | Socket and connection inspector: TCP/UDP sockets with owning processes, live monitor and exposure audit. |
+| [OContainerEsc](https://github.com/owlsecx/OContainerEsc) | Defensive container escape auditor for Docker/Podman inspect output, Kubernetes pod specs and the current container. |
+| [OCSVLab](https://github.com/owlsecx/OCSVLab) | CSV / TSV data lab: schema, filter, sort, dedupe, statistics, group-by, data-quality reports and conversion. |
 
-### Python (37)
+### Python (53)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -648,6 +652,22 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OSpecter](https://github.com/owlsecx/OSpecter) | Tactical port scanner with fingerprinting, OS detection and TLS audit |
 | [OSQL](https://github.com/owlsecx/OSQL) | SQL injection scanner for authorised testing |
 | [OVolatile](https://github.com/owlsecx/OVolatile) | Interactive Volatility 3 front-end for memory forensics |
+| [OCiPipe](https://github.com/owlsecx/OCiPipe) | Offline CI/CD pipeline security linter for GitHub Actions, GitLab CI, Bitbucket, Azure Pipelines and Drone, with SARIF output. |
+| [OClassic](https://github.com/owlsecx/OClassic) | Classical cipher suite: Caesar, Vigenère, Atbash, rail fence, XOR and more, with an interactive menu and CLI. |
+| [OCloud](https://github.com/owlsecx/OCloud) | Cloud evidence collector for Google Takeout, iCloud, WhatsApp and photo exports. |
+| [OCloudCfg](https://github.com/owlsecx/OCloudCfg) | Cloud IaC and config security auditor for Terraform, Kubernetes, CloudFormation and more, with SARIF output. |
+| [OCockpitX](https://github.com/owlsecx/OCockpitX) | Cockpit web console configuration auditor: TLS, auth, PAM, origins and exposure checks with SARIF output. |
+| [OConsulX](https://github.com/owlsecx/OConsulX) | Consul, etcd and Nomad configuration auditor for ACLs, TLS, encryption and exposure. |
+| [OContainer](https://github.com/owlsecx/OContainer) | Docker / OCI container security auditor: daemon, Dockerfile, Compose, images, containers and secrets, CIS-mapped. |
+| [OCookieX](https://github.com/owlsecx/OCookieX) | Cookie security analyzer and session auditor: flags, scope, SameSite, JWT inspection and fixes. |
+| [OCryptScan](https://github.com/owlsecx/OCryptScan) | Weak-cryptography source auditor: broken hashes, ciphers, modes, keys and TLS settings, graded with CI gates. |
+| [OCTF](https://github.com/owlsecx/OCTF) | CTF Swiss knife: encodings, hash ID, ROT and XOR brute force, magic bytes, JWT, Morse and classical cryptanalysis. |
+| [OCupsX](https://github.com/owlsecx/OCupsX) | CUPS printing-service configuration auditor: cupsd, cups-files, printers and cups-browsed, CWE/ATT&CK mapped, SARIF. |
+| [OCymulate](https://github.com/owlsecx/OCymulate) | Safe breach and attack simulation: HTTP/DNS C2 beacons, recon and obfuscation with MITRE ATT&CK coverage export. |
+| [ODeep](https://github.com/owlsecx/ODeep) | Digital forensics suite: carving, entropy, strings, steganography, overlay/polyglot, EXIF, archives and timeline. |
+| [ODhcpX](https://github.com/owlsecx/ODhcpX) | Offline DHCP and IPv6-RA server config auditor for ISC dhcpd, Kea, dnsmasq and radvd, with hardened templates and SARIF. |
+| [ODigest](https://github.com/owlsecx/ODigest) | Deep text intelligence: entropy, readability, IOC extraction, language guess, YARA-like rules, zero-width stego and Base64 hunting. |
+| [ODigger](https://github.com/owlsecx/ODigger) | Username OSINT hunter across 100+ platforms with confidence scoring, batch and variation scans, proxy support and reports. |
 
 ### Python, Scapy-based (9) — GPL-2.0
 
@@ -725,7 +745,7 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 91 OwlSec tools I have opened so far (54 Go, 37 Python) | **GPL-3.0** — full source published |
+| 110 OwlSec tools (57 Go, 53 Python) | **GPL-3.0** — full source published |
 | 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **All rights reserved** for now — distributed as pre-built executables; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
