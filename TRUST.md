@@ -1,9 +1,10 @@
 # Trust & Verification — Owl OS
 
-Owl OS ships closed-source security tools. That is a deliberate choice, and it
-places the burden of proof on us, not on you. This document is how we carry
-that burden: what is open, what is closed, what is inside every binary, and how
-you can verify all of it yourself.
+Owl OS ships original OwlSec security tools that are being opened in batches,
+and every one of them will have its source published by 1 January 2027. Until
+then, the burden of proof is on us, not on you. This document is how we carry
+that burden: what is already open, what is still to be published, what is
+inside every binary, and how you can verify all of it yourself.
 
 Last updated: 2026-11-25
 
@@ -22,7 +23,7 @@ Last updated: 2026-11-25
 
 ---
 
-## 2. What is open, what is closed, and why
+## 2. What is open, and what is being opened
 
 **Open / unmodified and fully traceable**
 
@@ -43,17 +44,17 @@ Last updated: 2026-11-25
   <https://github.com/owlsecx> and mirrored at <https://gitlab.com/owlsecx>.
   Each repository states its own licence.
 
-**Closed**
+**Being opened**
 
 - The remaining OwlSec tools written by Owlsec LLC are being opened in batches.
   Until then they are distributed as pre-built executables. Every OwlSec tool
   will have its source published by 1 January 2027.
-- Reason: they represent three years of original development and are the
-  commercial basis of the project.
+- Reason for the batches: each tool is cleaned up and prepared as a proper
+  project before its source is published. Until then, its source remains the
+  copyright of Owlsec LLC, all rights reserved.
 
-Closed source is an established model in this field — Burp Suite, Nessus,
-Cobalt Strike and Acunetix are all closed. What those products owe their users
-is verifiability by other means. So do we. Sections 3 to 6 are that.
+Until a tool's source is published, you can still verify what it contains and
+what it does by other means. Sections 3 to 6 are that.
 
 ---
 
@@ -113,7 +114,7 @@ Current state of the toolkit:
 - Any network traffic a tool generates is traffic **you asked it to generate**
   against **the target you specified**.
 
-Do not take our word for it — closed binaries can be observed:
+Do not take our word for it — pre-built binaries can be observed:
 
 ```bash
 # Watch every network connection a tool makes
@@ -127,7 +128,7 @@ sudo tcpdump -i any -w tool.pcap &
 firejail --net=none ./OToolName --help
 ```
 
-Behavioural verification works on closed software. We encourage it.
+Behavioural verification works on any pre-built binary. We encourage it.
 
 ---
 

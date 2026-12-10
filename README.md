@@ -794,7 +794,7 @@ Every OwlSec tool distributed as a pre-built binary publishes two files in its o
 - **`THIRD-PARTY-NOTICES.md`** — the full licence text of every third-party
   component, extracted from the shipped binary.
 
-You can therefore verify exactly what is inside a closed tool without its source.
+You can therefore verify exactly what is inside a pre-built tool even before its source is published.
 
 Use only on systems you own or have explicit written permission to test.
 Full terms: [EULA.md](EULA.md).

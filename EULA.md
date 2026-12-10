@@ -10,7 +10,7 @@ By downloading, installing, copying, or using Owl OS, you agree to this Agreemen
 
 ### 1. What this Agreement covers
 
-This Agreement covers **Owl OS**, including the official ISO image, the installed operating system, the official apt repository, and Owlsec's own closed-source tools and components shipped with them.
+This Agreement covers **Owl OS**, including the official ISO image, the installed operating system, the official apt repository, and Owlsec's own tools and components shipped with them.
 
 It does not replace the licenses of third-party software bundled with Owl OS, and it does not replace the license of a published OwlSec tool, as explained in Sections 6 and 7.
 
@@ -18,7 +18,7 @@ It does not replace the licenses of third-party software bundled with Owl OS, an
 
 Owl OS is **free of charge** for personal, educational, and commercial use, including professional penetration-testing engagements.
 
-Owl OS **as a whole** — the compilation, the Owl branding and artwork, the documentation, and Owlsec's own tools — is **closed-source and all rights reserved**. It is not an open-source product, and it is not licensed under the MIT License or any other open-source license.
+Owl OS **as a whole** — the compilation, the Owl branding and artwork, the documentation, and Owlsec's own tools — is the copyright of Owlsec LLC and is distributed free of charge under this Agreement. It is not an open-source product, and it is not licensed under the MIT License or any other open-source license.
 
 This does not change the license of the third-party software included in Owl OS. Owl OS is built on Debian GNU/Linux 12, and every Debian package it ships is redistributed **unmodified**, at the exact version published by the Debian project. Owlsec LLC has not patched or rebuilt any GPL- or LGPL-licensed package. Those packages keep their own licenses, and nothing in this Agreement restricts the rights those licenses grant you.
 
@@ -48,14 +48,14 @@ You may:
 
 You may not:
 
-1. **Sell** Owl OS, or charge a license fee, subscription, or paywall for the ISO, the apt repository, or Owlsec's closed-source tools.
+1. **Sell** Owl OS, or charge a license fee, subscription, or paywall for the ISO, the apt repository, or Owlsec's tools.
 2. **Modify the official ISO and redistribute** the modified image, or create and distribute a derivative or rebranded operating system based on Owl OS.
 3. **Remove, hide, or replace** Owl OS branding, copyright notices, trademarks, or official checksums from any copy you redistribute.
-4. **Reverse engineer**, decompile, or disassemble Owlsec's closed-source components, except to the extent that applicable law gives you a non-waivable right to do so (for example, limited interoperability rights).
+4. **Reverse engineer**, decompile, or disassemble Owlsec's components whose source is not yet published, except to the extent that applicable law gives you a non-waivable right to do so (for example, limited interoperability rights).
 5. **Describe Owl OS as open source** or as MIT-licensed, or apply an open-source license to Owl OS itself.
 6. Use Owlsec or Owl OS names or logos in a way that suggests Owlsec endorses, or is the source of, a modified or third-party product.
 
-These restrictions apply to Owl OS and to Owlsec's closed-source components. They do not take away rights you have under third-party licenses or under the license of a published OwlSec tool (Sections 6 and 7).
+These restrictions apply to Owl OS and to Owlsec's components whose source is not yet published. They do not take away rights you have under third-party licenses or under the license of a published OwlSec tool (Sections 6 and 7).
 
 ### 6. Third-party software
 
@@ -71,7 +71,7 @@ Some OwlSec tools are published at [https://github.com/owlsecx](https://github.c
 
 This Agreement does not replace the license of a published tool.
 
-Tools or components that Owlsec has not published remain all rights reserved and are covered by this Agreement.
+Tools or components that Owlsec has not published remain the copyright of Owlsec LLC, all rights reserved, until published, and are covered by this Agreement.
 
 ### 8. Authorized use only
 
