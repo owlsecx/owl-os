@@ -38,8 +38,8 @@ Last updated: 2026-11-25
 
 **Published under the GNU GPL, with full source**
 
-- 39 OwlSec tools written in Go are released under **GPL-3.0**, and 11 written
-  in Python under **GPL-2.0**. Their complete source is published at
+- 119 OwlSec tools have published source: 110 under **GPL-3.0** and 9
+  (Python, Scapy-based) under **GPL-2.0**. Their complete source is published at
   <https://github.com/owlsecx> and mirrored at <https://gitlab.com/owlsecx>.
   Each repository states its own licence.
 
