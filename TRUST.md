@@ -39,7 +39,7 @@ Last updated: 2026-11-25
 
 **Published under the GNU GPL, with full source**
 
-- 119 OwlSec tools have published source: 110 under **GPL-3.0** and 9
+- 120 OwlSec tools have published source: 111 under **GPL-3.0** and 9
   (Python, Scapy-based) under **GPL-2.0**. Their complete source is published at
   <https://github.com/owlsecx> and mirrored at <https://gitlab.com/owlsecx>.
   Each repository states its own licence.

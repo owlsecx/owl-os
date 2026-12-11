@@ -535,8 +535,8 @@ split into a clean multi-file project, with a prebuilt binary in its **v1.0**
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-**119 OwlSec tools** have their source published today: **110 under the GNU GPL-3.0**
-(**57 written in Go** and **53 written in Python**), opened one by one, and
+**120 OwlSec tools** have their source published today: **111 under the GNU GPL-3.0**
+(**57 written in Go** and **54 written in Python**), opened one by one, and
 **9 Python (Scapy-based) tools** published earlier as single-file source under the
 **GNU GPL-2.0**.
 
@@ -609,7 +609,7 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OContainerEsc](https://github.com/owlsecx/OContainerEsc) | Defensive container escape auditor for Docker/Podman inspect output, Kubernetes pod specs and the current container. |
 | [OCSVLab](https://github.com/owlsecx/OCSVLab) | CSV / TSV data lab: schema, filter, sort, dedupe, statistics, group-by, data-quality reports and conversion. |
 
-### Python (53)
+### Python (54)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -619,6 +619,7 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OAlchemy](https://github.com/owlsecx/OAlchemy) | Identify unknown data, then hash, encode, convert and analyze it |
 | [OAlias](https://github.com/owlsecx/OAlias) | Reproducible fake-identity generator for authorised testing and QA data |
 | [OAnalyze](https://github.com/owlsecx/OAnalyze) | Advanced cryptanalysis suite (classical ciphers, hashes, entropy) |
+| [OAnon](https://github.com/owlsecx/OAnon) | Privacy and anonymity control center — private Tor, bridges, hardened browser, system-wide kill switch and leak test |
 | [OAnsibleX](https://github.com/owlsecx/OAnsibleX) | Offline Ansible playbook / role / inventory security linter |
 | [OApiScan](https://github.com/owlsecx/OApiScan) | REST / GraphQL API security auditor (OpenAPI, OWASP API Top 10) |
 | [OApkscan](https://github.com/owlsecx/OApkscan) | APK / IPA / AAB static analysis engine — permissions, secrets, malware, C2 |
@@ -745,7 +746,7 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 110 OwlSec tools (57 Go, 53 Python) | **GPL-3.0** — full source published |
+| 111 OwlSec tools (57 Go, 54 Python) | **GPL-3.0** — full source published |
 | 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **Being opened in batches** — distributed as pre-built executables for now; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
