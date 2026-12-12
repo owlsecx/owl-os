@@ -39,7 +39,7 @@ Last updated: 2026-11-25
 
 **Published under the GNU GPL, with full source**
 
-- 120 OwlSec tools have published source: 111 under **GPL-3.0** and 9
+- 146 OwlSec tools have published source: 137 under **GPL-3.0** and 9
   (Python, Scapy-based) under **GPL-2.0**. Their complete source is published at
   <https://github.com/owlsecx> and mirrored at <https://gitlab.com/owlsecx>.
   Each repository states its own licence.
@@ -101,9 +101,9 @@ ever seeing our code.
 
 Current state of the toolkit:
 
-- 199 tools bundle **no third-party packages at all** — only the Python
+- 257 tools bundle **no third-party packages at all** — only the Python or Go
   standard library.
-- 51 tools bundle third-party libraries, each listed with version and license.
+- 56 tools bundle third-party libraries, each listed with version and license.
 
 ---
 

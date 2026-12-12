@@ -531,12 +531,12 @@ sudo apt update && sudo apt install owl-system
 
 I am opening the source code of my OwlSec tools one by one. Each one I open gets
 its complete source published in its own repository under the **GNU GPL-3.0**,
-split into a clean multi-file project, with a prebuilt binary in its **v1.0**
+split into a clean multi-file project, with a prebuilt binary in its GitHub
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-**120 OwlSec tools** have their source published today: **111 under the GNU GPL-3.0**
-(**57 written in Go** and **54 written in Python**), opened one by one, and
+**146 OwlSec tools** have their source published today: **137 under the GNU GPL-3.0**
+(**60 written in Go** and **77 written in Python**), opened one by one, and
 **9 Python (Scapy-based) tools** published earlier as single-file source under the
 **GNU GPL-2.0**.
 
@@ -545,7 +545,7 @@ build them and audit them.
 
 — Khaled.s.Haddad
 
-### Go (57)
+### Go (60)
 
 Written in Go with **no third-party dependencies** — only the Go standard library.
 
@@ -608,8 +608,11 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OConns](https://github.com/owlsecx/OConns) | Socket and connection inspector: TCP/UDP sockets with owning processes, live monitor and exposure audit. |
 | [OContainerEsc](https://github.com/owlsecx/OContainerEsc) | Defensive container escape auditor for Docker/Podman inspect output, Kubernetes pod specs and the current container. |
 | [OCSVLab](https://github.com/owlsecx/OCSVLab) | CSV / TSV data lab: schema, filter, sort, dedupe, statistics, group-by, data-quality reports and conversion. |
+| [OChanHop](https://github.com/owlsecx/OChanHop) | Offline Wi-Fi channel planner and survey analyzer with interference scoring and regulatory / DFS compliance checks. |
+| [OChecksum](https://github.com/owlsecx/OChecksum) | Bulk hashing and file-integrity lab: many algorithms, checksum manifests, compare, duplicates, HMAC and hash identification. |
+| [OLicense](https://github.com/owlsecx/OLicense) | License and SPDX scanner: identify licenses, validate expressions, scan trees, check compatibility and write NOTICES. |
 
-### Python (54)
+### Python (77)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -669,6 +672,29 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [ODhcpX](https://github.com/owlsecx/ODhcpX) | Offline DHCP and IPv6-RA server config auditor for ISC dhcpd, Kea, dnsmasq and radvd, with hardened templates and SARIF. |
 | [ODigest](https://github.com/owlsecx/ODigest) | Deep text intelligence: entropy, readability, IOC extraction, language guess, YARA-like rules, zero-width stego and Base64 hunting. |
 | [ODigger](https://github.com/owlsecx/ODigger) | Username OSINT hunter across 100+ platforms with confidence scoring, batch and variation scans, proxy support and reports. |
+| [ODisk](https://github.com/owlsecx/ODisk) | Read-only forensic disk suite: MBR/GPT, hashing, hex, entropy, strings, signature carving, cloning and filesystem identity. |
+| [ODNSHunt](https://github.com/owlsecx/ODNSHunt) | Fast DNS subdomain enumerator with wildcard filtering, CT logs, zone transfer checks and takeover detection. |
+| [ODNSHuntX](https://github.com/owlsecx/ODNSHuntX) | DNSSEC chain audit, CAA checks and advanced subdomain discovery. |
+| [ODirHunt](https://github.com/owlsecx/ODirHunt) | Web inventory crawler: endpoints, JS hunting, secrets, parameter mining, WAF detection and an SSRF guard. |
+| [ODive](https://github.com/owlsecx/ODive) | LFI / RFI / path traversal scanner with encodings, PHP wrappers, log poisoning and confidence scoring. |
+| [OEcho](https://github.com/owlsecx/OEcho) | ICMP host discovery and ping sweep with TCP fallback, latency percentiles, traceroute and an offline self-test. |
+| [OElasticX](https://github.com/owlsecx/OElasticX) | Offline Elasticsearch / OpenSearch configuration auditor with CIS, CWE and ATT&CK references and SARIF output. |
+| [OEncode](https://github.com/owlsecx/OEncode) | CTF encode / decode chain engine: auto-detect, recursive unwrap, Base58, Gzip+Base64 and XOR/Caesar brute force. |
+| [OGet](https://github.com/owlsecx/OGet) | Secure multi-file downloader with dry-run by default, resume, proxy, rate limiting, integrity reports and optional encryption. |
+| [OChronyX](https://github.com/owlsecx/OChronyX) | Offline chrony / NTP time-sync configuration auditor for chronyd, ntpd, systemd-timesyncd and OpenNTPD, with SARIF output. |
+| [OGitSec](https://github.com/owlsecx/OGitSec) | Git repository secret and history auditor: working tree and full commit history, entropy and rule-based detection. |
+| [OGitlabX](https://github.com/owlsecx/OGitlabX) | Offline GitLab self-managed / Omnibus configuration auditor: sign-up, 2FA, TLS, tokens, CI runners and registry exposure. |
+| [OICS](https://github.com/owlsecx/OICS) | ICS / SCADA / OT offline security auditor with protocol intelligence, packet decoding and inventory audit. |
+| [OIpaX](https://github.com/owlsecx/OIpaX) | Offline FreeIPA / Red Hat IdM server configuration auditor: HBAC, sudo, 389-ds, Dogtag CA and secret permissions. |
+| [OJenkinsX](https://github.com/owlsecx/OJenkinsX) | Offline Jenkins controller hardening auditor: credentials, users, jobs, script approvals, plugin CVEs and JCasC. |
+| [OLdapX](https://github.com/owlsecx/OLdapX) | Offline LDAP / directory-service configuration auditor for OpenLDAP, 389-ds, FreeIPA and ApacheDS. |
+| [OLibvirtX](https://github.com/owlsecx/OLibvirtX) | Offline KVM / QEMU / libvirt hypervisor configuration auditor covering domain XML, sVirt, pools and secrets. |
+| [OLint](https://github.com/owlsecx/OLint) | Static code security analyzer: dangerous-pattern catalogue, secret and entropy detection and CWE mapping across many languages. |
+| [OBinScope](https://github.com/owlsecx/OBinScope) | Static executable triage analyzer for ELF, PE and Mach-O: structure, entropy, strings and IOCs, hardening and packer flags. |
+| [OChisel](https://github.com/owlsecx/OChisel) | Network packet crafter and decoder for TCP, UDP, ICMP and ARP: craft, decode, sniff, SYN scan, PCAP replay and checksum lab. |
+| [OLogX](https://github.com/owlsecx/OLogX) | Security log analyzer / SIEM-lite: SSH, sudo and web parsers, brute-force and spray detection, IOCs, timeline and baseline diff. |
+| [OLuksX](https://github.com/owlsecx/OLuksX) | Linux disk-encryption configuration auditor: LUKS1/LUKS2 headers, crypttab / fstab, clevis, TPM2 and FIDO2, ciphers and keyslots. |
+| [OZone](https://github.com/owlsecx/OZone) | DNS enumeration and zone inspector: records, AXFR, subdomain brute force, wildcard and takeover checks, DNSSEC, SPF / DMARC and ASN. |
 
 ### Python, Scapy-based (9) — GPL-2.0
 
@@ -746,7 +772,7 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 111 OwlSec tools (57 Go, 54 Python) | **GPL-3.0** — full source published |
+| 137 OwlSec tools (60 Go, 77 Python) | **GPL-3.0** — full source published |
 | 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **Being opened in batches** — distributed as pre-built executables for now; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
