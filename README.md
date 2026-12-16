@@ -535,8 +535,8 @@ split into a clean multi-file project, with a prebuilt binary in its GitHub
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-**146 OwlSec tools** have their source published today: **137 under the GNU GPL-3.0**
-(**60 written in Go** and **77 written in Python**), opened one by one, and
+**200 OwlSec tools** have their source published today: **191 under the GNU GPL-3.0**
+(**60 written in Go** and **131 written in Python**), opened one by one, and
 **9 Python (Scapy-based) tools** published earlier as single-file source under the
 **GNU GPL-2.0**.
 
@@ -612,7 +612,7 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OChecksum](https://github.com/owlsecx/OChecksum) | Bulk hashing and file-integrity lab: many algorithms, checksum manifests, compare, duplicates, HMAC and hash identification. |
 | [OLicense](https://github.com/owlsecx/OLicense) | License and SPDX scanner: identify licenses, validate expressions, scan trees, check compatibility and write NOTICES. |
 
-### Python (77)
+### Python (131)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -695,6 +695,60 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OLogX](https://github.com/owlsecx/OLogX) | Security log analyzer / SIEM-lite: SSH, sudo and web parsers, brute-force and spray detection, IOCs, timeline and baseline diff. |
 | [OLuksX](https://github.com/owlsecx/OLuksX) | Linux disk-encryption configuration auditor: LUKS1/LUKS2 headers, crypttab / fstab, clevis, TPM2 and FIDO2, ciphers and keyslots. |
 | [OZone](https://github.com/owlsecx/OZone) | DNS enumeration and zone inspector: records, AXFR, subdomain brute force, wildcard and takeover checks, DNSSEC, SPF / DMARC and ASN. |
+| [OAnonFtp](https://github.com/owlsecx/OAnonFtp) | Read-only auditor that checks FTP servers for anonymous account access |
+| [OCarveX](https://github.com/owlsecx/OCarveX) | File carving from binary streams: extract embedded files by magic signature and reconstruct fragmented data |
+| [ODiff](https://github.com/owlsecx/ODiff) | Compare hashes, keys, certs and binary files with byte-level diffs |
+| [ODockerFile](https://github.com/owlsecx/ODockerFile) | Dockerfile and Compose security linter with CIS-style rules and SARIF |
+| [ODovecotX](https://github.com/owlsecx/ODovecotX) | Dovecot IMAP/POP3 configuration auditor: auth, passdb/userdb, SQL/LDAP, TLS, listeners, Sieve, SARIF |
+| [OEmailHarvest](https://github.com/owlsecx/OEmailHarvest) | Email and subdomain OSINT harvester with passive sources, DNS enrichment, MX/SPF/DMARC audit and exports |
+| [OEtcdX](https://github.com/owlsecx/OEtcdX) | etcd key-value store configuration auditor for TLS, auth, encryption and exposure with SARIF |
+| [OEvade](https://github.com/owlsecx/OEvade) | EDR evasion technique detection tester for purple-team validation of behavioural rules |
+| [OFim](https://github.com/owlsecx/OFim) | Host file integrity monitor with HMAC-signed baselines, change rules and reports |
+| [OFlatSnap](https://github.com/owlsecx/OFlatSnap) | Flatpak and Snap sandbox permission auditor with severity scoring and SARIF |
+| [OFlow](https://github.com/owlsecx/OFlow) | Network flow and connection session analyzer from /proc, ss or netstat dumps |
+| [OForge](https://github.com/owlsecx/OForge) | Mask wordlist generator and password-policy checker with Hashcat-style masks |
+| [OFtpdX](https://github.com/owlsecx/OFtpdX) | FTP server configuration hardening auditor for vsftpd, ProFTPD and Pure-FTPd with SARIF |
+| [OFuzzX](https://github.com/owlsecx/OFuzzX) | HTTP parameter and path fuzzer with mutations, scoring and interesting-hit filtering |
+| [OGitSrv](https://github.com/owlsecx/OGitSrv) | Self-hosted Git server auditor for Gitea, GitLab, Gitolite and more |
+| [OHarborX](https://github.com/owlsecx/OHarborX) | Harbor container registry configuration auditor for TLS, secrets and exposure |
+| [OHardn](https://github.com/owlsecx/OHardn) | Linux host hardening auditor for sysctl, users, sudo, filesystem and services |
+| [OHashId](https://github.com/owlsecx/OHashId) | Hash identifier and offline cracker with wordlists and rules |
+| [OHeaders](https://github.com/owlsecx/OHeaders) | HTTP security headers auditor with CSP analysis and remediation |
+| [OHex](https://github.com/owlsecx/OHex) | Hex editor and binary forensics toolkit with carving and entropy |
+| [OHttpdX](https://github.com/owlsecx/OHttpdX) | Web server configuration auditor for Apache, Nginx and Caddy |
+| [OIcingaX](https://github.com/owlsecx/OIcingaX) | Monitoring configuration hardening auditor for Icinga, Nagios and NRPE |
+| [OIdsCfg](https://github.com/owlsecx/OIdsCfg) | IDS/NSM/HIDS configuration auditor for Suricata, Snort, Zeek and Wazuh |
+| [OInbox](https://github.com/owlsecx/OInbox) | Phishing email header analyzer for SPF/DKIM/DMARC, hop path and spoofing risk |
+| [OIndex](https://github.com/owlsecx/OIndex) | Google dork query builder with 100+ templates across 14 categories |
+| [OJupyterX](https://github.com/owlsecx/OJupyterX) | Jupyter Notebook/Lab/Hub configuration auditor for exposure and secrets |
+| [OJwtX](https://github.com/owlsecx/OJwtX) | JWT/JWS/JWE security auditor with decode, verify and weakness checks |
+| [OKafkaX](https://github.com/owlsecx/OKafkaX) | Apache Kafka and ZooKeeper configuration auditor for TLS, ACLs and exposure |
+| [OKey](https://github.com/owlsecx/OKey) | Key derivation and password hashing with PBKDF2, scrypt, bcrypt and Argon2 |
+| [OMem](https://github.com/owlsecx/OMem) | Live memory forensics for Linux: dumps, process maps, strings and IOC scans |
+| [OMongoX](https://github.com/owlsecx/OMongoX) | Offline MongoDB configuration auditor for auth, TLS and exposure |
+| [OMqttX](https://github.com/owlsecx/OMqttX) | IoT MQTT broker configuration auditor for Mosquitto, EMQX, HiveMQ and more |
+| [OMySqlX](https://github.com/owlsecx/OMySqlX) | MySQL / MariaDB configuration auditor |
+| [ONextcloudX](https://github.com/owlsecx/ONextcloudX) | Nextcloud / ownCloud configuration hardening auditor for exposure, secrets and weak settings |
+| [ONexusX](https://github.com/owlsecx/ONexusX) | Sonatype Nexus Repository Manager configuration auditor |
+| [ONfsAudit](https://github.com/owlsecx/ONfsAudit) | Offline NFS export configuration auditor |
+| [ONode](https://github.com/owlsecx/ONode) | Network diagnostic suite: DNS, IP, port scan, Whois, ping, traceroute, SSL/TLS, GeoIP, HTTP headers and CIDR |
+| [ONomadX](https://github.com/owlsecx/ONomadX) | HashiCorp Nomad security auditor for TLS, ACLs and secrets |
+| [ONotes](https://github.com/owlsecx/ONotes) | Encrypted operator notebook for security work |
+| [OPad](https://github.com/owlsecx/OPad) | One-time pad / Vernam XOR cipher: secure OTP keys, encrypt and decrypt text and files, key entropy |
+| [OPamAudit](https://github.com/owlsecx/OPamAudit) | Offline Linux PAM configuration auditor |
+| [OParse](https://github.com/owlsecx/OParse) | Format, validate, convert, diff, query (JMESPath) and schema-check JSON, XML, YAML, TOML and CSV |
+| [OPass](https://github.com/owlsecx/OPass) | Cryptographically secure password generation with strength scoring, passphrases, history and export |
+| [OPcap](https://github.com/owlsecx/OPcap) | Offline PCAP forensic analyzer |
+| [OPdnsX](https://github.com/owlsecx/OPdnsX) | PowerDNS configuration hardening auditor |
+| [OPgX](https://github.com/owlsecx/OPgX) | Offline PostgreSQL configuration auditor |
+| [OPromX](https://github.com/owlsecx/OPromX) | Prometheus monitoring-stack configuration auditor |
+| [OProxy](https://github.com/owlsecx/OProxy) | Proxy intelligence framework: anonymity checks, GeoIP, speed and bulk proxy validation |
+| [OPuppetX](https://github.com/owlsecx/OPuppetX) | Puppet configuration-hardening auditor |
+| [ORadiusX](https://github.com/owlsecx/ORadiusX) | Offline AAA / RADIUS server configuration auditor for FreeRADIUS 2.x / 3.x |
+| [ORaptor](https://github.com/owlsecx/ORaptor) | Disk image forensics: identify, partition, carve, hash, strings and report on RAW / E01 / VMDK / VDI / QCOW2 images |
+| [ORedisX](https://github.com/owlsecx/ORedisX) | Redis / Valkey / KeyDB configuration auditor |
+| [OReg](https://github.com/owlsecx/OReg) | Linux persistence forensics: cron, systemd, init.d, rc.local, SSH, shell profiles, kernel modules, SUID/SGID, at jobs and XDG autostart |
+| [ORisk](https://github.com/owlsecx/ORisk) | USB Guardian that scans, monitors, whitelists and quarantines USB devices for forensics |
 
 ### Python, Scapy-based (9) — GPL-2.0
 
@@ -772,7 +826,7 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 137 OwlSec tools (60 Go, 77 Python) | **GPL-3.0** — full source published |
+| 191 OwlSec tools (60 Go, 131 Python) | **GPL-3.0** — full source published |
 | 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **Being opened in batches** — distributed as pre-built executables for now; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
