@@ -7,8 +7,44 @@ SHA256    : e90433ce59f1326fec191424ccd19fa182ff139d83ace6475e4b2454f3d7c7de
 Packages  : 2760
 
 Every package below is redistributed UNMODIFIED, at the exact version
-published by Debian. Corresponding source:
+listed. Corresponding source:
     apt-get source <name>=<version>    |    https://snapshot.debian.org/
+
+Almost all of these packages come from Debian. Two of them are installed
+from their upstream projects' own apt repositories, not from Debian:
+
+    metasploit-framework   6.5.13~20261124055653~1rapid7-1
+        from Rapid7 (https://docs.metasploit.com/), BSD-3-Clause
+    codium                 1.143.17232
+        VSCodium (https://vscodium.com/), MIT
+
+Both are redistributed unmodified, exactly as published by those projects.
+
+The ISO also contains third-party software that is not installed as a
+package and therefore does not appear in the list below. It lives under
+/opt, with launchers in /usr/local/bin:
+
+    /opt/ghidra          Ghidra 12.1.2 (NSA), Apache-2.0
+    /opt/burpsuite.jar   Burp Suite Community Edition 2026.3.3 (PortSwigger),
+                         launched by /usr/local/bin/burpsuite
+    /opt/zaproxy         OWASP ZAP 2.17.0
+    /opt/exploitdb       Exploit Database / searchsploit
+    /opt/jadx            jadx 1.5.7
+    /opt/spiderfoot      SpiderFoot 4.0.0
+    /opt/theHarvester    theHarvester 5.0.0
+    /opt/apktool         Apktool 3.0.3
+    /opt/dex2jar         dex2jar 2.4
+    /opt/commix          commix
+    /opt/enum4linux-ng   enum4linux-ng
+    /opt/responder       Responder
+    /opt/set             Social-Engineer Toolkit
+    /opt/xsstrike        XSStrike
+    /opt/jdk21           Eclipse Temurin 21.0.5 (JDK used by the Java tools)
+    /opt/ad-venv, /opt/mobile-venv   Python virtual environments
+
+Each of these keeps its own license, shipped alongside it (for example
+/opt/ghidra/LICENSE). The license files are the authoritative source for
+the terms that apply to each one.
 
 2ping	4.5-1.1
 accountsservice	22.08.8-6

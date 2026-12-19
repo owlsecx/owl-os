@@ -10,7 +10,11 @@ STATEMENT OF NON-MODIFICATION
 Owlsec LLC has not modified the source code of any GPL- or LGPL-licensed
 package distributed in Owl OS. Every such package is redistributed in the
 exact binary form published by the Debian project, at the exact version
-recorded in the accompanying PACKAGE-MANIFEST.txt.
+recorded in the accompanying PACKAGE-MANIFEST.txt. Two packages in that
+manifest, metasploit-framework (from Rapid7) and codium (VSCodium), are
+installed from their upstream projects' own apt repositories rather than
+from Debian; they are likewise redistributed unmodified, and their source
+code is available from those projects.
 
 Desktop appearance ("Owl branding") is applied solely through configuration:
 theme selection, dconf/gsettings values, wallpapers, boot splash artwork and
@@ -39,10 +43,13 @@ version as listed in PACKAGE-MANIFEST.txt.
 
 IMMEDIATE PUBLIC SOURCE ACCESS
 -------------------------------
-Because all packages are unmodified Debian packages, the corresponding source
+Because all packages are redistributed unmodified, the corresponding source
 code is also publicly available at any time, independently of this offer:
 
     apt-get source <package>=<version>
+
+For metasploit-framework and codium, use the source published by Rapid7 and
+VSCodium for the version listed in PACKAGE-MANIFEST.txt.
 
 The Debian snapshot archive retains every historical package version:
 
@@ -62,6 +69,10 @@ LLC. Those tools are separate and independent programs, distributed alongside
 the operating system on the same medium (mere aggregation under GPLv2
 Section 2). They are not derivative works of any GPL-licensed program, and
 they do not link against, embed, or incorporate GPL-licensed code.
+
+Where a tool that is still distributed as a pre-built binary bundles a
+GPL-licensed third-party library, that library remains under its own GPL
+license, and its source code is available from its upstream project.
 
 For each OwlSec tool, a machine-readable inventory of every bundled component
 and its license is published in that tool's repository as SBOM.cdx.json, with
