@@ -283,6 +283,7 @@ sudo apt update && sudo apt install owl-system
 | [OSnmpdX](https://github.com/owlsecx/OSnmpdX) | Offline Net-SNMP agent configuration auditor: communities, SNMPv3 users, VACM views and extend scripts. |
 | [OSpecter](https://github.com/owlsecx/OSpecter) | Multi-mode port scanning, service fingerprinting, OS detection, CVE hints, scripted probes, network sweep. |
 | [OStamp](https://github.com/owlsecx/OStamp) | Service fingerprinting suite: port scanning, banner grabbing, TLS intelligence and OS fingerprinting. |
+| [OSpecter](https://github.com/owlsecx/OSpecter) | Tactical port scanner with fingerprinting, OS detection and TLS audit |
 | [OSurge](https://github.com/owlsecx/OSurge) | ICMP / TCP / UDP crafting, traceroute, latency measurement, firewall rule validation. |
 | [OSweep](https://github.com/owlsecx/OSweep) | Network host discovery and inventory toolkit that tracks which hosts are alive and what changed between sweeps. |
 | [OTelProbe](https://github.com/owlsecx/OTelProbe) | Telnet security audit suite for credential checks, banner grab and CVE probing. |
@@ -362,6 +363,7 @@ sudo apt update && sudo apt install owl-system
 | [OCarve](https://github.com/owlsecx/OCarve) | Signature-based file carving suite for disk images, memory dumps, network captures and raw binaries. |
 | [OCarveX](https://github.com/owlsecx/OCarveX) | File carving from binary streams — extract embedded files by magic signature, reconstruct fragmented data, generate. |
 | [OCloud](https://github.com/owlsecx/OCloud) | Cloud evidence collector for Google Takeout, iCloud, WhatsApp and photo exports. |
+| [OARPX](https://github.com/owlsecx/OARPX) | ARP spoof / MITM and DNS spoof suite with recon and live LAN monitor |
 | [OCtopus](https://github.com/owlsecx/OCtopus) | Tactical Traffic Dissector & Credential Hunter covering Version : 1.0. |
 | [ODeep](https://github.com/owlsecx/ODeep) | Digital forensics suite for carving, entropy, steganography, memory and timeline analysis. |
 | [ODisasm](https://github.com/owlsecx/ODisasm) | Offline multi-arch disassembler — x86/x64/ARM/AArch64 decode, semantics, syscalls, ATT&CK mapping and graded reports. |
@@ -574,9 +576,9 @@ split into a clean multi-file project, with a prebuilt binary in its GitHub
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-**200 OwlSec tools** have their source published today: **191 under the GNU GPL-3.0**
-(**60 written in Go** and **131 written in Python**), opened one by one, and
-**9 Python (Scapy-based) tools** published earlier as single-file source under the
+**200 OwlSec tools** have their source published today: **189 under the GNU GPL-3.0**
+(**60 written in Go** and **129 written in Python**), opened one by one, and
+**11 Python (Scapy-based) tools** under the
 **GNU GPL-2.0**.
 
 > 📅 **On 1 January 2027, every OwlSec tool will be open source.**
@@ -668,7 +670,6 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OAppArmor](https://github.com/owlsecx/OAppArmor) | AppArmor profile and policy security auditor |
 | [OArgoX](https://github.com/owlsecx/OArgoX) | Offline, read-only security auditor for Argo CD and Flux CD GitOps manifests |
 | [OArmor](https://github.com/owlsecx/OArmor) | ARP packet crafter and network prober |
-| [OARPX](https://github.com/owlsecx/OARPX) | ARP spoof / MITM and DNS spoof suite with recon and live LAN monitor |
 | [OAttack](https://github.com/owlsecx/OAttack) | All-in-one recon, vuln scan, password audit and web fingerprinting toolkit |
 | [OAuditd](https://github.com/owlsecx/OAuditd) | Linux auditd configuration auditor — CIS / STIG coverage and rule grading |
 | [OAuthX](https://github.com/owlsecx/OAuthX) | OAuth 2.0 / OIDC provider and client security auditor |
@@ -692,7 +693,6 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OCrack](https://github.com/owlsecx/OCrack) | Hash and password cracker — dictionary, mask, hybrid, Markov and rules |
 | [ODecipher](https://github.com/owlsecx/ODecipher) | Text sleuth and cryptanalysis workbench — 38 operations |
 | [OGiteaX](https://github.com/owlsecx/OGiteaX) | Gitea / Forgejo configuration security auditor — 105 rules |
-| [OSpecter](https://github.com/owlsecx/OSpecter) | Tactical port scanner with fingerprinting, OS detection and TLS audit |
 | [OSQL](https://github.com/owlsecx/OSQL) | SQL injection scanner for authorised testing |
 | [OVolatile](https://github.com/owlsecx/OVolatile) | Interactive Volatility 3 front-end for memory forensics |
 | [OCiPipe](https://github.com/owlsecx/OCiPipe) | Offline CI/CD pipeline security linter for GitHub Actions, GitLab CI, Bitbucket, Azure Pipelines and Drone, with SARIF output. |
@@ -789,7 +789,7 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [OReg](https://github.com/owlsecx/OReg) | Linux persistence forensics: cron, systemd, init.d, rc.local, SSH, shell profiles, kernel modules, SUID/SGID, at jobs and XDG autostart |
 | [ORisk](https://github.com/owlsecx/ORisk) | USB Guardian that scans, monitors, whitelists and quarantines USB devices for forensics |
 
-### Python, Scapy-based (9) — GPL-2.0
+### Python, Scapy-based (11) — GPL-2.0
 
 Published earlier as single-file source. They will get the same multi-file layout later.
 
@@ -865,8 +865,8 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 191 OwlSec tools (60 Go, 131 Python) | **GPL-3.0** — full source published |
-| 9 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
+| 189 OwlSec tools (60 Go, 129 Python) | **GPL-3.0** — full source published |
+| 11 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Remaining OwlSec tools | **Being opened in batches** — distributed as pre-built executables for now; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
 
