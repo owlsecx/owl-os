@@ -572,8 +572,8 @@ sudo apt update && sudo apt install owl-system
 
 I have published the source code of every OwlSec tool. Each one has
 its complete source published in its own repository under the **GNU GPL**,
-split into a clean multi-file project, with a prebuilt binary in its GitHub
-release. I wrote these tools myself and I want anyone to be able to read them,
+split into a clean multi-file project. Most tools also have a prebuilt
+binary in their GitHub release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
 **313 OwlSec tools** have their source published: **302 under the GNU GPL-3.0**
