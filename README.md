@@ -17,7 +17,7 @@
 
 ## Why Owl OS
 
-- **275+ native tools** — recon, web, network, AD, cloud, forensics, hardening, wireless, crypto, OSINT and more
+- **313 open-source tools, 275+ of them in the Owl OS 1.0 ISO** — recon, web, network, AD, cloud, forensics, hardening, wireless, crypto, OSINT and more
 - **Debian-based** — familiar apt workflow, stable base, easy to extend
 - **Offensive + defensive + intelligence** — one toolkit for red, blue and intel work
 - **Install anywhere** — use the ISO, or add the Owl apt repo on Debian/Ubuntu
@@ -181,6 +181,9 @@ GNOME Boxes: attach `owl.iso`, give the VM at least **4 GB RAM** and a
 
 ## Install tools on any Debian/Ubuntu
 
+> **Do not add this repository to a production system.** It is built for Owl OS
+> and for test machines. See [TRUST.md](TRUST.md), section 8.
+
 ```bash
 curl -fsSL https://owlsec.org/repo/owl-os-archive-keyring.gpg | sudo tee /usr/share/keyrings/owl-os-archive-keyring.gpg >/dev/null
 echo "deb [arch=amd64 signed-by=/usr/share/keyrings/owl-os-archive-keyring.gpg] https://owlsec.org/repo/ owl-os main" | sudo tee /etc/apt/sources.list.d/owl-os.list
@@ -207,13 +210,13 @@ sudo apt update && sudo apt install owl-system
 | --- | --- |
 | [OApiScan](https://github.com/owlsecx/OApiScan) | OApiScan: REST/GraphQL API security auditor (OpenAPI, OWASP API Top 10). |
 | [OBalancer](https://github.com/owlsecx/OBalancer) | Load Balancing & Infrastructure Detector: Detect DNS LB, HTTP LB, CDN, WAF, TLS, GeoIP. |
-| [OBlast](https://github.com/owlsecx/OBlast) | Detect and confirm OS command injection via GET/POST/Header vectors. Echo-marker output extraction, time-based. |
+| [OBlast](https://github.com/owlsecx/OBlast) | Detects and confirms OS command injection through GET, POST and header vectors, with echo-marker output extraction and time-based blind detection. |
 | [OBreak](https://github.com/owlsecx/OBreak) | HTTP login-form credential tester with GET/POST/JSON support and success/failure detection. |
 | [OBurrow](https://github.com/owlsecx/OBurrow) | Interactive Local File Inclusion (LFI) hunter: path traversal, evasion encodings and PHP wrappers, threaded scanning with diff mode, and TXT/JSON/HTML reports. |
 | [OCockpitX](https://github.com/owlsecx/OCockpitX) | Cockpit web console configuration auditor: TLS, auth, PAM, origins and exposure checks with SARIF output. |
 | [OCookieX](https://github.com/owlsecx/OCookieX) | Cookie security analyzer and session auditor: flags, scope, SameSite, JWT inspection and fixes. |
-| [ODirHunt](https://github.com/owlsecx/ODirHunt) | Multi-threaded web crawler — endpoint discovery, sitemap/robots parsing, header & tech fingerprinting, form. |
-| [ODive](https://github.com/owlsecx/ODive) | Deep LFI/RFI/traversal detection. Built-in paths, expanded PHP wrappers, log poisoning, RFI module, confidence. |
+| [ODirHunt](https://github.com/owlsecx/ODirHunt) | Multi-threaded web crawler: endpoint discovery, sitemap/robots parsing, header and technology fingerprinting, and form detection. |
+| [ODive](https://github.com/owlsecx/ODive) | Deep LFI, RFI and path-traversal detection with built-in paths, PHP wrappers, log poisoning and confidence scoring. |
 | [OFuzzX](https://github.com/owlsecx/OFuzzX) | HTTP parameter and path fuzzer with mutations, scoring and interesting-hit filtering. |
 | [OGuacX](https://github.com/owlsecx/OGuacX) | Offline Apache Guacamole gateway configuration auditor: properties, user mappings, guacd and reverse proxy. |
 | [OHaproxyX](https://github.com/owlsecx/OHaproxyX) | Offline HAProxy load-balancer configuration auditor: stats page, runtime socket, TLS and backend verification. |
@@ -248,7 +251,7 @@ sudo apt update && sudo apt install owl-system
 | [OBruteSSH](https://github.com/owlsecx/OBruteSSH) | Professional multi-mode SSH security audit framework with adaptive threading, smart rate-limiting, CIDR/range. |
 | [OCANBus](https://github.com/owlsecx/OCANBus) | Defensive CAN bus analysis lab: decodes vehicle CAN captures with DBC files, profiles bus traffic and parses UDS/OBD-II diagnostics. |
 | [OChisel](https://github.com/owlsecx/OChisel) | Craft, inspect, decode, replay and capture raw TCP / UDP / ICMP / ARP / IPv6 packets. Accurate checksum. |
-| [OConns](https://github.com/owlsecx/OConns) | OConns is a socket and connection inspector that lists TCP/UDP sockets with their owning processes, monitors… |
+| [OConns](https://github.com/owlsecx/OConns) | Socket and connection inspector: TCP/UDP sockets with owning processes, live monitor and exposure audit. |
 | [OCraftX](https://github.com/owlsecx/OCraftX) | Build, inspect, decode, and send raw network frames ARP / ICMP / TCP / UDP / Custom — with live capture, hex. |
 | [ODhcpX](https://github.com/owlsecx/ODhcpX) | Offline DHCP and IPv6-RA server config auditor for ISC dhcpd, Kea, dnsmasq and radvd, with hardened templates and SARIF. |
 | [ODNSHunt](https://github.com/owlsecx/ODNSHunt) | ODNSHunt — Fast DNS Subdomain Enumerator for authorized security testing. |
@@ -328,7 +331,7 @@ sudo apt update && sudo apt install owl-system
 | [OCloudCfg](https://github.com/owlsecx/OCloudCfg) | Cloud IaC and config security auditor for Terraform, Kubernetes, CloudFormation and more, with SARIF output. |
 | [OConsulX](https://github.com/owlsecx/OConsulX) | Consul, etcd and Nomad configuration auditor for ACLs, TLS, encryption and exposure. |
 | [OContainer](https://github.com/owlsecx/OContainer) | Docker / OCI container security auditor: daemon, Dockerfile, Compose, images, containers and secrets, CIS-mapped. |
-| [OContainerEsc](https://github.com/owlsecx/OContainerEsc) | OContainerEsc is a defensive container escape auditor that checks Docker/Podman inspect output, Kubernetes pod… |
+| [OContainerEsc](https://github.com/owlsecx/OContainerEsc) | Defensive container escape auditor for Docker/Podman inspect output, Kubernetes pod specs and the current container. |
 | [ODockerFile](https://github.com/owlsecx/ODockerFile) | Dockerfile and Compose security linter with CIS-style rules and SARIF. |
 | [OEtcdX](https://github.com/owlsecx/OEtcdX) | etcd key-value store configuration auditor for TLS, auth, encryption and exposure with SARIF. |
 | [OGiteaX](https://github.com/owlsecx/OGiteaX) | Gitea / Forgejo configuration security auditor — app.ini, GITEA__/FORGEJO__ env, systemd & docker-compose, act_runner, built-in SSH and fronting NGINX; 105 rules with CWE/ATT&CK and TXT/MD/JSON/CSV/SARIF reports. |
@@ -354,7 +357,7 @@ sudo apt update && sudo apt install owl-system
 
 | Tool | Description |
 | --- | --- |
-| [OAmcache](https://github.com/owlsecx/OAmcache) | OAmcache is a Windows Amcache forensics tool with a native registry hive parser that extracts execution evidence,… |
+| [OAmcache](https://github.com/owlsecx/OAmcache) | Offline Windows Amcache and registry-hive forensics: execution timelines, IOC matching, and app and driver lists. |
 | [OBeacon](https://github.com/owlsecx/OBeacon) | C2 beacon hunter: finds hosts calling home on a timer by scoring connection regularity in logs or live sockets. |
 | [OBinwalk](https://github.com/owlsecx/OBinwalk) | Binary forensic analyzer: magic signatures, entropy, PE/ELF/Mach-O parsing, IOC extraction and polyglot detection. |
 | [OBiopsy](https://github.com/owlsecx/OBiopsy) | Advanced Digital Forensics & Intelligence Suite. |
@@ -404,7 +407,7 @@ sudo apt update && sudo apt install owl-system
 
 | Tool | Description |
 | --- | --- |
-| [OAMSIChk](https://github.com/owlsecx/OAMSIChk) | OAMSIChk is a defensive AMSI/ETW evasion detector that scans PowerShell scripts and files for AMSI bypasses, ETW… |
+| [OAMSIChk](https://github.com/owlsecx/OAMSIChk) | Defensive, offline AMSI/ETW evasion detector for scripts, with obfuscation scoring and Sigma rule output. |
 | [OAnon](https://github.com/owlsecx/OAnon) | Privacy and anonymity control center for Tor routing, leak checks and identity management. |
 | [OAppArmor](https://github.com/owlsecx/OAppArmor) | Offline, read-only AppArmor profile auditor with per-profile grades and TXT/MD/JSON/CSV/SARIF reports. |
 | [OAppArmorGen](https://github.com/owlsecx/OAppArmorGen) | AppArmor profile generator and linter: builds profiles from seven templates or a binary's ELF needs and grades existing profiles for risky rules. |
@@ -477,7 +480,7 @@ sudo apt update && sudo apt install owl-system
 | [OBLE](https://github.com/owlsecx/OBLE) | Read-only Bluetooth / BLE security auditor and risk grader for Linux hosts and nearby devices. |
 | [OBLEScan](https://github.com/owlsecx/OBLEScan) | Defensive Bluetooth LE enumerator: parses BLE captures to list advertising devices and decode AD structures, company IDs and service UUIDs. |
 | [OBTClassic](https://github.com/owlsecx/OBTClassic) | Defensive Bluetooth Classic (BR/EDR) recon analyzer: decodes discovery captures, Class-of-Device and EIR data and flags HID keystroke-injection risks. |
-| [OChanHop](https://github.com/owlsecx/OChanHop) | OChanHop is an offline Wi-Fi channel planner that analyzes site-survey CSVs, scores interference across 2.4/5/6 GHz… |
+| [OChanHop](https://github.com/owlsecx/OChanHop) | Offline Wi-Fi channel planner and survey analyzer with interference scoring and regulatory / DFS compliance checks. |
 | [ODeauth](https://github.com/owlsecx/ODeauth) | Offline 802.11 deauth/disassoc analyzer — radiotap, PMF posture, attack waves, sequence spoofing and graded reports. |
 | [OEAPOL](https://github.com/owlsecx/OEAPOL) | Offline EAPOL/802.1X analyzer — 4-way handshakes, PMKID, EAP methods, weak-auth signals and graded reports. |
 | [OGPSSpoofChk](https://github.com/owlsecx/OGPSSpoofChk) | Offline GPS spoofing checker — NMEA/802.11 capture signals, geo consistency and graded reports. |
@@ -495,7 +498,7 @@ sudo apt update && sudo apt install owl-system
 | [OASN1](https://github.com/owlsecx/OASN1) | ASN.1/DER/BER/X.509 lab: decodes and lints DER structures, names OIDs and inspects certificates, keys and CSRs. |
 | [OCertMonitor](https://github.com/owlsecx/OCertMonitor) | Certificate Transparency Monitor: Monitor CT logs for suspicious SSL/TLS certificates. |
 | [OCertX](https://github.com/owlsecx/OCertX) | X.509 certificate inspector for TLS chains, expiry, fingerprints, OCSP and CSR analysis. |
-| [OChecksum](https://github.com/owlsecx/OChecksum) | OChecksum is a file integrity lab that hashes files with 20 algorithms, creates and verifies sha256sum/SFV/JSON… |
+| [OChecksum](https://github.com/owlsecx/OChecksum) | Bulk hashing and file-integrity lab: many algorithms, checksum manifests, compare, duplicates, HMAC and hash identification. |
 | [OCipher](https://github.com/owlsecx/OCipher) | Classical cipher toolkit: Caesar, Vigenère, Playfair, Affine, Rail Fence, Bacon, XOR, brute force and auto-detect. |
 | [OClassic](https://github.com/owlsecx/OClassic) | OClassic — Professional Classical Cipher Suite for authorized security testing. |
 | [OConvertX](https://github.com/owlsecx/OConvertX) | Advanced Data Encoder / Decoder Suite: Multi-format encoding, decoding, analysis & crypto. |
@@ -515,7 +518,7 @@ sudo apt update && sudo apt install owl-system
 | [OJA3](https://github.com/owlsecx/OJA3) | TLS fingerprinting lab: computes JA3, JA3S, JA4 and JA4S fingerprints from PCAPs, raw hellos or live servers and checks them against blocklists. |
 | [OKDF](https://github.com/owlsecx/OKDF) | PBKDF2 and HKDF key-derivation playground: derive keys, verify pbkdf2_sha256 strings and benchmark safe iteration counts. |
 | [OKey](https://github.com/owlsecx/OKey) | Derive cryptographic keys from passwords using PBKDF2, scrypt, bcrypt*, Argon2*. Password strength meter, salt. |
-| [OLicense](https://github.com/owlsecx/OLicense) | OLicense is a license and SPDX scanner that identifies licenses in source trees, validates SPDX expressions, checks… |
+| [OLicense](https://github.com/owlsecx/OLicense) | License and SPDX scanner: identify licenses, validate expressions, scan trees, check compatibility and write NOTICES. |
 | [OPad](https://github.com/owlsecx/OPad) | Generate cryptographically secure OTP keys, encrypt and decrypt text/files using Vernam XOR cipher, key entropy. |
 | [OPass](https://github.com/owlsecx/OPass) | Cryptographically secure password generation with strength scoring, passphrases, history & export. |
 | [OPolicy](https://github.com/owlsecx/OPolicy) | Password policy auditor and advisor for JSON, PAM, Windows GPO, AWS IAM and Keycloak policies. |
@@ -546,7 +549,7 @@ sudo apt update && sudo apt install owl-system
 | Tool | Description |
 | --- | --- |
 | [OBaseConv](https://github.com/owlsecx/OBaseConv) | Base converter and encoding lab: converts numbers between bases 2–62, encodes and decodes many codecs and auto-detects unknown encodings. |
-| [OCSVLab](https://github.com/owlsecx/OCSVLab) | OCSVLab is a CSV/TSV data lab for previewing, filtering, sorting, deduplicating, profiling and converting tabular… |
+| [OCSVLab](https://github.com/owlsecx/OCSVLab) | CSV / TSV data lab: schema, filter, sort, dedupe, statistics, group-by, data-quality reports and conversion. |
 | [OCTF](https://github.com/owlsecx/OCTF) | CTF Swiss knife: encodings, hash ID, ROT and XOR brute force, magic bytes, JWT, Morse and classical cryptanalysis. |
 | [OSteg](https://github.com/owlsecx/OSteg) | Steganography suite for hiding and recovering data in images, audio, documents and text. |
 
@@ -572,7 +575,7 @@ sudo apt update && sudo apt install owl-system
 
 I have published the source code of every OwlSec tool. Each one has
 its complete source published in its own repository under the **GNU GPL**,
-split into a clean multi-file project. Most tools also have a prebuilt
+split into a clean multi-file project (three tools are a single file). Most tools also have a prebuilt
 binary in their GitHub release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
@@ -606,7 +609,7 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OC2](https://github.com/owlsecx/OC2) | OC2: command-and-control framework detector (offline) |
 | [OCANBus](https://github.com/owlsecx/OCANBus) | OCANBus: CAN bus capture and analysis lab |
 | [OCaps](https://github.com/owlsecx/OCaps) | OCaps: Linux capabilities auditor |
-| [OCronGen](https://github.com/owlsecx/OCronGen) | OCronGen is a crontab studio that builds, explains and validates cron expressions, previews next runs, lints… |
+| [OCronGen](https://github.com/owlsecx/OCronGen) | Cron builder, validator and explainer with next-run previews, crontab auditing and conversion to systemd, Kubernetes and more. |
 | [OCVSS](https://github.com/owlsecx/OCVSS) | OCVSS: CVSS 3.1/4.0 Calculator |
 | [ODeauth](https://github.com/owlsecx/ODeauth) | ODeauth: 802.11 Deauth/Disassoc Analyzer |
 | [ODedupe](https://github.com/owlsecx/ODedupe) | ODedupe: Duplicate File Hunter |

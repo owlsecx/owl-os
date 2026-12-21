@@ -10,7 +10,7 @@ By downloading, installing, copying, or using Owl OS, you agree to this Agreemen
 
 ### 1. What this Agreement covers
 
-This Agreement covers **Owl OS**, including the official ISO image, the installed operating system, the official apt repository, and Owlsec's own tools and components shipped with them.
+This Agreement covers **Owl OS**, including the official ISO image, the installed operating system, the official apt repository, and Owlsec's own components shipped with them. The OwlSec tools published under the GNU GPL are licensed separately, as explained in Section 7.
 
 It does not replace the licenses of third-party software bundled with Owl OS, and it does not replace the license of a published OwlSec tool, as explained in Sections 6 and 7.
 
@@ -18,7 +18,9 @@ It does not replace the licenses of third-party software bundled with Owl OS, an
 
 Owl OS is **free of charge** for personal, educational, and commercial use, including professional penetration-testing engagements.
 
-Owl OS **as a whole** — the compilation, the Owl branding and artwork, the documentation, and Owlsec's own tools — is the copyright of Owlsec LLC and is distributed free of charge under this Agreement. It is not an open-source product, and it is not licensed under the MIT License or any other open-source license.
+Owl OS **as a whole** — the compilation, the Owl branding and artwork, and the documentation — is the copyright of Owlsec LLC and is distributed free of charge under this Agreement. It is not an open-source product, and it is not licensed under the MIT License or any other open-source license.
+
+The OwlSec tools are separate programs. They are open source under the GNU GPL, and nothing in this Agreement restricts the rights that license grants you (Section 7).
 
 This does not change the license of the third-party software included in Owl OS. Owl OS is built on Debian GNU/Linux 12, and every Debian package it ships is redistributed **unmodified**, at the exact version published by the Debian project. Owlsec LLC has not patched or rebuilt any GPL- or LGPL-licensed package. Those packages keep their own licenses, and nothing in this Agreement restricts the rights those licenses grant you.
 
@@ -48,7 +50,7 @@ You may:
 
 You may not:
 
-1. **Sell** Owl OS, or charge a license fee, subscription, or paywall for the ISO, the apt repository, or Owlsec's tools.
+1. **Sell** Owl OS, or charge a license fee, subscription, or paywall for the ISO or the apt repository. This does not limit your rights under the GNU GPL in the published OwlSec tools (Section 7).
 2. **Modify the official ISO and redistribute** the modified image, or create and distribute a derivative or rebranded operating system based on Owl OS.
 3. **Remove, hide, or replace** Owl OS branding, copyright notices, trademarks, or official checksums from any copy you redistribute.
 4. **Reverse engineer**, decompile, or disassemble Owlsec's components whose source is not yet published, except to the extent that applicable law gives you a non-waivable right to do so (for example, limited interoperability rights).

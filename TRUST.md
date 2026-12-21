@@ -126,9 +126,9 @@ Behavioural verification works on any pre-built binary. We encourage it.
   permanently available from Debian:
   `apt-get source <pkg>=<version>` or <https://snapshot.debian.org/>.
 - Our OwlSec tools are separate, independent programs distributed on the
-  same medium (mere aggregation under GPLv2 §2). They do not link against,
-  embed or incorporate GPL-licensed code. The published source of each tool is
-  the evidence.
+  same medium (mere aggregation under GPLv2 §2). 11 of them are built on Scapy,
+  which is GPL-2.0, and are released under GPL-2.0 for that reason. The
+  published source of each tool shows every library it uses.
 
 If you believe we have a compliance problem, write to info@owlsec.org with the
 package and version. We will fix it or publish the source.
@@ -173,7 +173,8 @@ to reproduce, and impact.
 Honestly: the base system does not. It is Debian 12 with a Cinnamon desktop
 and the same well-known tools Kali also packages.
 
-The difference is the **275+ original OwlSec tools** — auditors, hardening
+The difference is the original OwlSec tools (**313 in total, 275+ of them in
+the Owl OS 1.0 ISO**) — auditors, hardening
 checkers and intelligence utilities written for this distribution, organised
 into categories, with consistent CLI conventions and machine-readable output
 (JSON, CSV, SARIF) suitable for pipelines.

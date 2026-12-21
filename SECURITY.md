@@ -15,8 +15,9 @@ Include as much of the following as you can:
 
 ## What to expect
 
-- We acknowledge reports as soon as we can, normally within a few days.
-- We investigate, prepare a fix, and let you know when it is available.
+- We acknowledge reports within 72 hours.
+- We aim to ship a fix or a mitigation within 30 days, and let you know when
+  it is available.
 - We credit reporters who want to be named.
 
 ## Scope

@@ -67,8 +67,8 @@ other licenses that require source availability.
 It does not cover the OwlSec security tools developed by Owlsec
 LLC. Those tools are separate and independent programs, distributed alongside
 the operating system on the same medium (mere aggregation under GPLv2
-Section 2). They are not derivative works of any GPL-licensed program, and
-they do not link against, embed, or incorporate GPL-licensed code.
+Section 2). 11 of them are built on Scapy, which is licensed under GPL-2.0,
+and are released under GPL-2.0 for that reason.
 
 Where an OwlSec tool bundles a GPL-licensed third-party library, that library
 remains under its own GPL license, and its source code is available from its
