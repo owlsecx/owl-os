@@ -1,12 +1,11 @@
 # Trust & Verification — Owl OS
 
-Owl OS ships original OwlSec security tools that are being opened in batches,
-and every one of them will have its source published by 1 January 2027. Until
-then, the burden of proof is on us, not on you. This document is how we carry
-that burden: what is already open, what is still to be published, what is
-inside every binary, and how you can verify all of it yourself.
+Owl OS ships original OwlSec security tools, and the source code of every one
+of them is now published. The burden of proof is on us, not on you. This
+document is how we carry that burden: what is open, what is inside every tool,
+and how you can verify all of it yourself.
 
-Last updated: 2026-11-25
+Last updated: 2026-12-21
 
 ---
 
@@ -23,7 +22,7 @@ Last updated: 2026-11-25
 
 ---
 
-## 2. What is open, and what is being opened
+## 2. What is open
 
 **Open / unmodified and fully traceable**
 
@@ -39,22 +38,13 @@ Last updated: 2026-11-25
 
 **Published under the GNU GPL, with full source**
 
-- 200 OwlSec tools have published source: 191 under **GPL-3.0** and 9
+- All 313 OwlSec tools have published source: 302 under **GPL-3.0** and 11
   (Python, Scapy-based) under **GPL-2.0**. Their complete source is published at
   <https://github.com/owlsecx> and mirrored at <https://gitlab.com/owlsecx>.
   Each repository states its own licence.
 
-**Being opened**
-
-- The remaining OwlSec tools written by Owlsec LLC are being opened in batches.
-  Until then they are distributed as pre-built executables. Every OwlSec tool
-  will have its source published by 1 January 2027.
-- Reason for the batches: each tool is cleaned up and prepared as a proper
-  project before its source is published. Until then, its source remains the
-  copyright of Owlsec LLC, all rights reserved.
-
-Until a tool's source is published, you can still verify what it contains and
-what it does by other means. Sections 3 to 6 are that.
+You can also verify what each tool contains and what it does by other means.
+Sections 3 to 6 are that.
 
 ---
 
@@ -85,25 +75,19 @@ rejected by APT itself.
 
 ---
 
-## 4. Know exactly what is inside every tool — without the source
+## 4. Know exactly what is inside every tool
 
-Each tool repository contains two files, generated directly from the shipped
-binary:
-
-| File | What it gives you |
-|---|---|
-| `SBOM.cdx.json` | A CycloneDX Software Bill of Materials: the SHA-256 of the binary, the bundled CPython version, and **every** bundled library with its exact version and license. |
-| `THIRD-PARTY-NOTICES.md` | The full license text of every third-party component, extracted from the binary itself. |
-
-You can feed the SBOM to any standard scanner (Grype, Trivy, Dependency-Track,
-OWASP dependency tooling) and audit our dependencies for known CVEs without
-ever seeing our code.
+Every OwlSec tool now has its complete source code published in its own
+repository at <https://github.com/owlsecx> and mirrored at
+<https://gitlab.com/owlsecx>. You can read exactly what each tool contains and
+what it does, and see every library it uses, directly from the source.
 
 Current state of the toolkit:
 
 - 257 tools bundle **no third-party packages at all** — only the Python or Go
   standard library.
-- 56 tools bundle third-party libraries, each listed with version and license.
+- 56 tools bundle third-party libraries, which can be seen in their
+  published source.
 
 ---
 
@@ -143,8 +127,8 @@ Behavioural verification works on any pre-built binary. We encourage it.
   `apt-get source <pkg>=<version>` or <https://snapshot.debian.org/>.
 - Our OwlSec tools are separate, independent programs distributed on the
   same medium (mere aggregation under GPLv2 §2). They do not link against,
-  embed or incorporate GPL-licensed code. The SBOM for each tool is the
-  evidence.
+  embed or incorporate GPL-licensed code. The published source of each tool is
+  the evidence.
 
 If you believe we have a compliance problem, write to info@owlsec.org with the
 package and version. We will fix it or publish the source.
@@ -195,5 +179,5 @@ into categories, with consistent CLI conventions and machine-readable output
 (JSON, CSV, SARIF) suitable for pipelines.
 
 If the OwlSec tools are not useful to you, Kali or BlackArch will serve you
-better, and we would rather say so than oversell. Check the SBOMs, read the
+better, and we would rather say so than oversell. Read the source, read the
 tool list, and judge for yourself.

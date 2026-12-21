@@ -570,23 +570,22 @@ sudo apt update && sudo apt install owl-system
 
 ## 🔓 Open Source — my progress
 
-I am opening the source code of my OwlSec tools one by one. Each one I open gets
-its complete source published in its own repository under the **GNU GPL-3.0**,
+I have published the source code of every OwlSec tool. Each one has
+its complete source published in its own repository under the **GNU GPL**,
 split into a clean multi-file project, with a prebuilt binary in its GitHub
 release. I wrote these tools myself and I want anyone to be able to read them,
 build them and audit them.
 
-**200 OwlSec tools** have their source published today: **189 under the GNU GPL-3.0**
-(**60 written in Go** and **129 written in Python**), opened one by one, and
+**313 OwlSec tools** have their source published: **302 under the GNU GPL-3.0**
+(**63 written in Go** and **239 written in Python**), and
 **11 Python (Scapy-based) tools** under the
 **GNU GPL-2.0**.
 
-> 📅 **On 1 January 2027, every OwlSec tool will be open source.**
-> Until then I keep opening them in batches, and this list grows with each one.
+> 📅 **Every OwlSec tool is now open source.**
 
 — Khaled.s.Haddad
 
-### Go (60)
+### Go (63)
 
 Written in Go with **no third-party dependencies** — only the Go standard library.
 
@@ -652,8 +651,11 @@ Written in Go with **no third-party dependencies** — only the Go standard libr
 | [OChanHop](https://github.com/owlsecx/OChanHop) | Offline Wi-Fi channel planner and survey analyzer with interference scoring and regulatory / DFS compliance checks. |
 | [OChecksum](https://github.com/owlsecx/OChecksum) | Bulk hashing and file-integrity lab: many algorithms, checksum manifests, compare, duplicates, HMAC and hash identification. |
 | [OLicense](https://github.com/owlsecx/OLicense) | License and SPDX scanner: identify licenses, validate expressions, scan trees, check compatibility and write NOTICES. |
+| [OAttckNav](https://github.com/owlsecx/OAttckNav) | Offline MITRE ATT&CK navigator: search 706 techniques and 174 threat groups, build Navigator layers and grade detection coverage against a group's TTPs. |
+| [OBandwidth](https://github.com/owlsecx/OBandwidth) | Bandwidth and throughput monitor: tracks per-interface traffic from /proc/net/dev with live graphs, grades link health and ranks top talkers. |
+| [OJA3](https://github.com/owlsecx/OJA3) | TLS fingerprinting lab: computes JA3, JA3S, JA4 and JA4S fingerprints from PCAPs, raw hellos or live servers and checks them against blocklists. |
 
-### Python (131)
+### Python (239)
 
 Each one is split into a proper Python package with a `pyproject.toml`.
 
@@ -788,19 +790,131 @@ Each one is split into a proper Python package with a `pyproject.toml`.
 | [ORedisX](https://github.com/owlsecx/ORedisX) | Redis / Valkey / KeyDB configuration auditor |
 | [OReg](https://github.com/owlsecx/OReg) | Linux persistence forensics: cron, systemd, init.d, rc.local, SSH, shell profiles, kernel modules, SUID/SGID, at jobs and XDG autostart |
 | [ORisk](https://github.com/owlsecx/ORisk) | USB Guardian that scans, monitors, whitelists and quarantines USB devices for forensics |
+| [OAttackIQ](https://github.com/owlsecx/OAttackIQ) | Breach and Attack Simulation (BAS) Tool covering A lightweight tool to safely test security controls and improve. |
+| [OBackup](https://github.com/owlsecx/OBackup) | Offline auditor for backup configuration and exposed backup artifacts across restic, borg, bacula, rclone and more. |
+| [OBalancer](https://github.com/owlsecx/OBalancer) | Load Balancing & Infrastructure Detector: Detect DNS LB, HTTP LB, CDN, WAF, TLS, GeoIP. |
+| [OBannerGrab](https://github.com/owlsecx/OBannerGrab) | Multi-threaded banner grabbing with active service probing, SSL/TLS fingerprinting, CVE hints, port-range parsing. |
+| [OBruteSSH](https://github.com/owlsecx/OBruteSSH) | Professional multi-mode SSH security audit framework with adaptive threading, smart rate-limiting, CIDR/range. |
+| [OConvertX](https://github.com/owlsecx/OConvertX) | Advanced Data Encoder / Decoder Suite: Multi-format encoding, decoding, analysis & crypto. |
+| [OCraftX](https://github.com/owlsecx/OCraftX) | Build, inspect, decode, and send raw network frames ARP / ICMP / TCP / UDP / Custom — with live capture, hex. |
+| [OCronAudit](https://github.com/owlsecx/OCronAudit) | Linux scheduled-task and persistence auditor for cron, systemd timers, at jobs and other startup points, live or offline. |
+| [OCrypt](https://github.com/owlsecx/OCrypt) | Modern encryption utility with PBKDF2-SHA256 key stretching and secure local key storage. |
+| [OCryptSim](https://github.com/owlsecx/OCryptSim) | Safe, non-destructive ransomware chain emulation for EDR / XDR / SIEM detection testing and incident response drills. |
+| [OEntropy](https://github.com/owlsecx/OEntropy) | Measure randomness quality of files, text, byte streams, and cryptographic keys. |
+| [OFirewall](https://github.com/owlsecx/OFirewall) | Offline firewall ruleset auditor for iptables, nftables and ufw, with shadowed-rule and exposure analysis. |
+| [OGlusterX](https://github.com/owlsecx/OGlusterX) | Offline GlusterFS configuration hardening auditor for volumes, glusterd and geo-replication. |
+| [OGpgX](https://github.com/owlsecx/OGpgX) | Offline GnuPG / OpenPGP keyring and configuration auditor: weak algorithms, expiry and agent settings. |
+| [OGrafanaX](https://github.com/owlsecx/OGrafanaX) | Offline configuration auditor for Grafana, Prometheus, Alertmanager and Loki. |
+| [OGraylogX](https://github.com/owlsecx/OGraylogX) | Offline Graylog server configuration hardening auditor: secrets, TLS, inputs and pipelines. |
+| [OGuacX](https://github.com/owlsecx/OGuacX) | Offline Apache Guacamole gateway configuration auditor: properties, user mappings, guacd and reverse proxy. |
+| [OHaproxyX](https://github.com/owlsecx/OHaproxyX) | Offline HAProxy load-balancer configuration auditor: stats page, runtime socket, TLS and backend verification. |
+| [OK8sRbac](https://github.com/owlsecx/OK8sRbac) | Offline Kubernetes RBAC analyzer that flags risky roles and traces privilege-escalation paths. |
+| [OKeepaliveX](https://github.com/owlsecx/OKeepaliveX) | Offline keepalived (VRRP / LVS) configuration auditor: VRRP auth, unicast peers, scripts and LVS settings. |
+| [OKeycloakX](https://github.com/owlsecx/OKeycloakX) | Offline Keycloak auditor for realm exports and server configuration. |
+| [OLiteSpeedX](https://github.com/owlsecx/OLiteSpeedX) | Offline OpenLiteSpeed / LiteSpeed configuration auditor: listeners, TLS, WebAdmin, PHP/LSAPI and suEXEC. |
+| [OMac](https://github.com/owlsecx/OMac) | Professional MAC Address Management Suite covering Version : 1.0.0. |
+| [OMail](https://github.com/owlsecx/OMail) | Professional-grade authorised phishing simulation & security awareness testing platform. |
+| [OMailSec](https://github.com/owlsecx/OMailSec) | Email-domain authentication auditor for SPF, DKIM, DMARC, MTA-STS, TLS-RPT, DANE and BIMI. |
+| [OMatrixX](https://github.com/owlsecx/OMatrixX) | Offline Matrix Synapse homeserver configuration auditor, including workers, reverse proxies and coturn. |
+| [OMemcacheX](https://github.com/owlsecx/OMemcacheX) | Offline Memcached and Varnish Cache hardening auditor: SASL, TLS, UDP amplification, admin CLI and VCL ACLs. |
+| [OMinioX](https://github.com/owlsecx/OMinioX) | Offline MinIO / Ceph RGW configuration and S3 bucket-policy auditor. |
+| [ONetX](https://github.com/owlsecx/ONetX) | Network forensic and traffic analysis toolkit with Geo-IP, process mapping and live connections. |
+| [OPassForce](https://github.com/owlsecx/OPassForce) | Auth-flow audit, rate-limit / WAF detection, CSRF analysis, cookie inspection, response heuristics. |
+| [OPassport](https://github.com/owlsecx/OPassport) | Advanced IP/Domain geolocation with multi-API fallback, WHOIS lookup, threat intelligence, DNS records, port scan. |
+| [OPhish](https://github.com/owlsecx/OPhish) | Phishing and smishing detection engine for URLs, SMS, .eml emails and QR-code images. |
+| [OPhishGuard](https://github.com/owlsecx/OPhishGuard) | Offline phishing email analyzer: Received chain, SPF/DKIM/DMARC, URLs and attachments. |
+| [OPhpIni](https://github.com/owlsecx/OPhpIni) | Offline PHP runtime configuration auditor for php.ini, conf.d, PHP-FPM pools, .user.ini and .htaccess. |
+| [OPolicy](https://github.com/owlsecx/OPolicy) | Password policy auditor and advisor for JSON, PAM, Windows GPO, AWS IAM and Keycloak policies. |
+| [OPortX](https://github.com/owlsecx/OPortX) | Threaded TCP port scanner with host discovery, banner grabbing and TXT/JSON/CSV export. |
+| [OPrivEsc](https://github.com/owlsecx/OPrivEsc) | Linux local privilege-escalation enumerator: SUID/SGID, sudo rights, writable paths, cron, timers and mounts. |
+| [OProc](https://github.com/owlsecx/OProc) | Linux process behavioral and memory forensics analyzer: process trees, sockets, open files and memory strings. |
+| [ORabbitX](https://github.com/owlsecx/ORabbitX) | Offline RabbitMQ configuration auditor for rabbitmq.conf, advanced.config, plugins and definitions exports. |
+| [ORadar](https://github.com/owlsecx/ORadar) | Visualize RDP brute-force sources on an interactive map. |
+| [ORegHunt](https://github.com/owlsecx/ORegHunt) | Offline Windows registry hive parser and auditor with MITRE-mapped forensic findings. |
+| [ORegTrust](https://github.com/owlsecx/ORegTrust) | Offline container image trust auditor for Podman, Buildah, Skopeo, CRI-O, containerd and Docker. |
+| [ORelay](https://github.com/owlsecx/ORelay) | Bidirectional TCP bridge, port forwarding, traffic inspection, multi-client relay, packet capture, protocol analysis. |
+| [OReport](https://github.com/owlsecx/OReport) | Penetration-test report and findings generator with CWE tagging, CVSS 3.1 scoring and multi-format export. |
+| [ORule](https://github.com/owlsecx/ORule) | Firewall Rule Change Auditor: Forensics-grade firewall monitoring & diffing. |
+| [OSaltX](https://github.com/owlsecx/OSaltX) | Offline SaltStack configuration hardening auditor for master, minion, salt-api, pillar and state files. |
+| [OSaml](https://github.com/owlsecx/OSaml) | Offline SAML, SSO and OIDC configuration auditor for metadata, assertions and client documents. |
+| [OSbom](https://github.com/owlsecx/OSbom) | SBOM generator (CycloneDX / SPDX) with offline vulnerability matching across many lockfile ecosystems. |
+| [OScorer](https://github.com/owlsecx/OScorer) | PowerShell Obfuscation Scorer: Risk scoring for PowerShell obfuscation techniques. |
+| [OSeccomp](https://github.com/owlsecx/OSeccomp) | Offline seccomp-bpf profile auditor for Docker/OCI, systemd, Firejail, LXC and syscall lists. |
+| [OSeLinux](https://github.com/owlsecx/OSeLinux) | Offline SELinux configuration and policy posture auditor. |
+| [OSerial](https://github.com/owlsecx/OSerial) | Offline insecure-deserialization auditor for serialized blobs and source trees across Java, Python, PHP and .NET. |
+| [OSharp](https://github.com/owlsecx/OSharp) | Purple Team Simulator: Safe adversary technique simulation (Linux). |
+| [OShield](https://github.com/owlsecx/OShield) | Login behavior anomaly engine (UEBA) using temporal, geo, velocity and device signals. |
+| [OSight](https://github.com/owlsecx/OSight) | Query live endpoint data using SQL. Collect process, port, user, file, network, and system intelligence for purple. |
+| [OSignal](https://github.com/owlsecx/OSignal) | RSA & ECDSA digital signatures, key management, certificate inspection, and signature audit. |
+| [OSmbScan](https://github.com/owlsecx/OSmbScan) | SMB / NetBIOS exposure scanner: discovers file-sharing hosts and reports their security posture. |
+| [OSmtpX](https://github.com/owlsecx/OSmtpX) | Offline SMTP / MTA configuration auditor for Postfix, Exim, OpenSMTPD and Sendmail. |
+| [OSnmp](https://github.com/owlsecx/OSnmp) | Ultra-fast parallel SNMP scanning, community brute-force, OID walk, system enumeration. |
+| [OSnmpdX](https://github.com/owlsecx/OSnmpdX) | Offline Net-SNMP agent configuration auditor: communities, SNMPv3 users, VACM views and extend scripts. |
+| [OSpiderX](https://github.com/owlsecx/OSpiderX) | BFS web crawling, JS rendering, link extraction, sitemap generation, login support, URL probing. |
+| [OSquidX](https://github.com/owlsecx/OSquidX) | Offline Squid proxy configuration hardening auditor for forward and reverse deployments. |
+| [OSshAudit](https://github.com/owlsecx/OSshAudit) | Read-only SSH configuration and exposure auditor: sshd_config hardening, host keys and authorized_keys. |
+| [OSssdX](https://github.com/owlsecx/OSssdX) | Offline auditor for the Linux identity-client stack: SSSD, NSS, Kerberos and realmd. |
+| [OStackX](https://github.com/owlsecx/OStackX) | Offline OpenStack configuration security auditor for Keystone, Nova, Neutron, Glance, Cinder and Horizon. |
+| [OStamp](https://github.com/owlsecx/OStamp) | Service fingerprinting suite: port scanning, banner grabbing, TLS intelligence and OS fingerprinting. |
+| [OSteg](https://github.com/owlsecx/OSteg) | Steganography suite for hiding and recovering data in images, audio, documents and text. |
+| [OStrength](https://github.com/owlsecx/OStrength) | Password strength analyzer: entropy and pattern scoring, leetspeak normalisation, common-password checks and crack-time estimates. |
+| [OSubStorm](https://github.com/owlsecx/OSubStorm) | Passive subdomain and DNS intelligence harvester: aggregates 11 OSINT sources such as crt.sh, AlienVault OTX and URLScan, resolves hosts and flags potential takeovers. |
+| [OSudoAudit](https://github.com/owlsecx/OSudoAudit) | Offline sudoers policy auditor with 60+ checks for aliases, Runas specs, tags and includes. |
+| [OSupply](https://github.com/owlsecx/OSupply) | Offline software supply-chain risk auditor for npm and Python: dependency confusion, typosquatting and risky scripts. |
+| [OSupport](https://github.com/owlsecx/OSupport) | Incident and system reporting tool for collecting diagnostics and support packages. |
+| [OSweep](https://github.com/owlsecx/OSweep) | Network host discovery and inventory toolkit that tracks which hosts are alive and what changed between sweeps. |
+| [OSysctl](https://github.com/owlsecx/OSysctl) | Offline Linux kernel sysctl hardening auditor comparing live and persistent values. |
+| [OSyslogX](https://github.com/owlsecx/OSyslogX) | Offline auditor for rsyslog, syslog-ng, systemd-journald and logrotate configurations. |
+| [OSystemdX](https://github.com/owlsecx/OSystemdX) | Offline systemd service sandboxing and exposure scorer with drop-in aware unit analysis. |
+| [OTaker](https://github.com/owlsecx/OTaker) | Subdomain asset visualizer: screenshots, HTML report, ASN, Wayback history and CVE hints. |
+| [OTele](https://github.com/owlsecx/OTele) | Authorized motion monitor for physical-security lab camera and motion detection. |
+| [OTelProbe](https://github.com/owlsecx/OTelProbe) | Telnet security audit suite for credential checks, banner grab and CVE probing. |
+| [OTftpX](https://github.com/owlsecx/OTftpX) | Offline TFTP and PXE network-boot server configuration auditor. |
+| [OThreat](https://github.com/owlsecx/OThreat) | Malicious URL Intelligence Engine: URL reputation via VirusTotal + URLScan.io. |
+| [OTLSScan](https://github.com/owlsecx/OTLSScan) | TLS/SSL configuration and certificate auditor: protocols, ciphers and X.509 chain analysis. |
+| [OTomcatX](https://github.com/owlsecx/OTomcatX) | Offline Apache Tomcat configuration auditor: shutdown port, AJP/Ghostcat, connectors, realms and manager apps. |
+| [OTorX](https://github.com/owlsecx/OTorX) | Tor privacy suite for circuit control, browser routing, identity and DNS leak testing. |
+| [OTrack](https://github.com/owlsecx/OTrack) | Advanced network reconnaissance and diagnostics for systems you own or are authorized to test. |
+| [OTraefikX](https://github.com/owlsecx/OTraefikX) | Offline Traefik v2/v3 configuration auditor for static, dynamic and Docker-label configs. |
+| [OTrap](https://github.com/owlsecx/OTrap) | Honeypot toolkit that emulates SSH, HTTP, FTP, Telnet, SMTP, MySQL, Redis, RDP and DNS to log attacker activity. |
+| [OUnboundX](https://github.com/owlsecx/OUnboundX) | Offline Unbound DNS resolver hardening auditor: access control, DNSSEC, cache hardening and remote control. |
+| [OUsbGuard](https://github.com/owlsecx/OUsbGuard) | Offline USBGuard policy and USB device-authorization auditor. |
+| [OUSBTrace](https://github.com/owlsecx/OUSBTrace) | Windows USB forensics from offline registry hives: USBSTOR, MountedDevices, Enum\USB, timeline and anomalies. |
+| [Ouser](https://github.com/owlsecx/Ouser) | OSINT Username Scanner: Multi-platform username presence detection. |
+| [OVarnishX](https://github.com/owlsecx/OVarnishX) | Offline Varnish Cache configuration auditor for VCL files and service arguments. |
+| [OVault](https://github.com/owlsecx/OVault) | Encrypted local password vault with full credential management and advanced security. |
+| [OVendors](https://github.com/owlsecx/OVendors) | ARP Analysis & MAC Fingerprinting: ARP scan, vendor lookup, conflict detection. |
+| [OVerifyX](https://github.com/owlsecx/OVerifyX) | Cryptographic hash calculation & verification, multi-algorithm, batch mode, deep file analysis, tamper detection. |
+| [Overlord](https://github.com/owlsecx/Overlord) | SMB enumeration framework with risk scoring, MITRE mapping and SIEM output. |
+| [OVigilant](https://github.com/owlsecx/OVigilant) | Advanced system monitoring and security audit tool for Debian Linux hosts. |
+| [OVoipX](https://github.com/owlsecx/OVoipX) | Offline VoIP server configuration auditor for Asterisk and FreeSWITCH. |
+| [OVpnAudit](https://github.com/owlsecx/OVpnAudit) | Offline OpenVPN and WireGuard server configuration auditor: ciphers, TLS, keys and file permissions. |
+| [OWardenX](https://github.com/owlsecx/OWardenX) | Offline Vaultwarden deployment hardening auditor for env files, Docker Compose, config and reverse proxy. |
+| [OWarning](https://github.com/owlsecx/OWarning) | Credential Dumping Early Warning: File + Process + ptrace/TracerPid correlation. |
+| [OWayback](https://github.com/owlsecx/OWayback) | Wayback Machine archive scanner for historical URL and subdomain recon. |
+| [OWeb](https://github.com/owlsecx/OWeb) | Web reconnaissance and security analysis suite: headers, SSL/TLS, technologies, cookies, ports and DNS with a scored posture report. |
+| [OWebShell](https://github.com/owlsecx/OWebShell) | Web shell and backdoor detector for PHP/ASP/JSP trees with signatures, heuristics and baselines. |
+| [OWifiAudit](https://github.com/owlsecx/OWifiAudit) | Wi-Fi security auditor that surveys nearby networks and grades encryption and configuration. |
+| [OWordlist](https://github.com/owlsecx/OWordlist) | Advanced OSINT-based wordlist generator for Debian Linux. |
+| [OWpConfX](https://github.com/owlsecx/OWpConfX) | Offline WordPress configuration auditor for wp-config.php, .htaccess and server rules. |
+| [OXrdpX](https://github.com/owlsecx/OXrdpX) | Offline xrdp / RDP server configuration auditor: encryption, authentication and session settings. |
+| [OYaraX](https://github.com/owlsecx/OYaraX) | YARA-style malware scanner with built-in rules, IOC hash/string matching and entropy checks. |
+| [OZabbixX](https://github.com/owlsecx/OZabbixX) | Offline Zabbix server, proxy and agent configuration auditor. |
 
 ### Python, Scapy-based (11) — GPL-2.0
 
-Published earlier as single-file source. They will get the same multi-file layout later.
+Most are split into a Python package; ONetwatch, OTraceX and OVector are published as single-file source.
 
 | Tool | Description |
 |---|---|
+| [OARPX](https://github.com/owlsecx/OARPX) | ARP Spoof / MiTM + DNS Spoof Suite: ARP poisoning, DNS spoofing, recon, live monitor. |
 | [OCtopus](https://github.com/owlsecx/OCtopus) | Traffic dissector and credential hunter |
 | [ONetwatch](https://github.com/owlsecx/ONetwatch) | Network MITM, ARP and packet sentinel for live LAN monitoring |
 | [OPoison](https://github.com/owlsecx/OPoison) | ARP spoof and MITM detection engine |
 | [Orbit](https://github.com/owlsecx/Orbit) | Strategic network reconnaissance |
 | [ORouteX](https://github.com/owlsecx/ORouteX) | Routing protocol attack suite |
 | [OSniffer](https://github.com/owlsecx/OSniffer) | Defensive network monitor for DNS/HTTP/TLS/SSH with scan detection |
+| [OSpecter](https://github.com/owlsecx/OSpecter) | Multi-mode port scanning, service fingerprinting, OS detection, CVE hints, scripted probes, network sweep. |
 | [OSurge](https://github.com/owlsecx/OSurge) | ICMP / TCP / UDP crafting, traceroute and firewall rule validation |
 | [OTraceX](https://github.com/owlsecx/OTraceX) | TCP session-based traceroute through firewalls |
 | [OVector](https://github.com/owlsecx/OVector) | Host discovery, DNS recon, NDP and traffic analysis |
@@ -865,9 +979,8 @@ source code has been altered.
 | Component | Licence |
 |---|---|
 | Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
-| 189 OwlSec tools (60 Go, 129 Python) | **GPL-3.0** — full source published |
+| 302 OwlSec tools (63 Go, 239 Python) | **GPL-3.0** — full source published |
 | 11 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
-| Remaining OwlSec tools | **Being opened in batches** — distributed as pre-built executables for now; all of them will be open source on 1 January 2027 |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
 
 Each tool states its own licence in its own repository at
@@ -903,18 +1016,13 @@ Historical versions are kept in the Debian snapshot archive at
 directly, write to info@owlsec.org stating the release version and the package
 name and version, and we will supply it.
 
-### Transparency for the pre-built tools
+### Transparency for the OwlSec tools
 
-Every OwlSec tool distributed as a pre-built binary publishes two files in its own repository:
-
-- **`SBOM.cdx.json`** — a CycloneDX Software Bill of Materials listing the
-  binary's SHA-256, the bundled CPython version, and **every** bundled library
-  with its exact version and licence. Feed it to Grype, Trivy or
-  Dependency-Track and audit our dependencies for known CVEs yourself.
-- **`THIRD-PARTY-NOTICES.md`** — the full licence text of every third-party
-  component, extracted from the shipped binary.
-
-You can therefore verify exactly what is inside a pre-built tool even before its source is published.
+Every OwlSec tool now has its complete source code published in its own
+repository at [github.com/owlsecx](https://github.com/owlsecx) and
+[gitlab.com/owlsecx](https://gitlab.com/owlsecx). You can therefore read
+exactly what is inside each tool, see every library it uses, and build it
+yourself.
 
 Use only on systems you own or have explicit written permission to test.
 Full terms: [EULA.md](EULA.md).

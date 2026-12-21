@@ -70,13 +70,12 @@ the operating system on the same medium (mere aggregation under GPLv2
 Section 2). They are not derivative works of any GPL-licensed program, and
 they do not link against, embed, or incorporate GPL-licensed code.
 
-Where a tool that is still distributed as a pre-built binary bundles a
-GPL-licensed third-party library, that library remains under its own GPL
-license, and its source code is available from its upstream project.
+Where an OwlSec tool bundles a GPL-licensed third-party library, that library
+remains under its own GPL license, and its source code is available from its
+upstream project.
 
-For each OwlSec tool, a machine-readable inventory of every bundled component
-and its license is published in that tool's repository as SBOM.cdx.json, with
-full third-party license texts in THIRD-PARTY-NOTICES.md.
+The complete source code of every OwlSec tool is published in that tool's
+repository, so every component it uses can be read directly from the source.
 
 
 Owlsec LLC

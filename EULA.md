@@ -65,13 +65,13 @@ That software remains under its own licenses. This Agreement does not limit, rep
 
 ### 7. OwlSec tools published in public repositories
 
-Some OwlSec tools are published at [https://github.com/owlsecx](https://github.com/owlsecx) and [https://gitlab.com/owlsecx](https://gitlab.com/owlsecx).
+The OwlSec tools are published at [https://github.com/owlsecx](https://github.com/owlsecx) and [https://gitlab.com/owlsecx](https://gitlab.com/owlsecx).
 
-200 OwlSec tools already have published source: 191 under the GNU GPL-3.0 and 9 (Python, Scapy-based) under the GNU GPL-2.0. The remaining tools are being opened in batches, and every OwlSec tool will have its source published by 1 January 2027. Each tool's license is stated in its own repository.
+All 313 OwlSec tools have published source: 302 under the GNU GPL-3.0 and 11 (Python, Scapy-based) under the GNU GPL-2.0. Each tool's license is stated in its own repository.
 
 This Agreement does not replace the license of a published tool.
 
-Tools or components that Owlsec has not published remain the copyright of Owlsec LLC, all rights reserved, until published, and are covered by this Agreement.
+Owl OS and Owlsec's components whose source is not published remain the copyright of Owlsec LLC, all rights reserved, and are covered by this Agreement.
 
 ### 8. Authorized use only
 
