@@ -53,11 +53,11 @@ You may not:
 1. **Sell** Owl OS, or charge a license fee, subscription, or paywall for the ISO or the apt repository. This does not limit your rights under the GNU GPL in the published OwlSec tools (Section 7).
 2. **Modify the official ISO and redistribute** the modified image, or create and distribute a derivative or rebranded operating system based on Owl OS.
 3. **Remove, hide, or replace** Owl OS branding, copyright notices, trademarks, or official checksums from any copy you redistribute.
-4. **Reverse engineer**, decompile, or disassemble Owlsec's components whose source is not yet published, except to the extent that applicable law gives you a non-waivable right to do so (for example, limited interoperability rights).
+4. **Reverse engineer**, decompile, or disassemble Owl OS itself, except to the extent that applicable law gives you a non-waivable right to do so (for example, limited interoperability rights).
 5. **Describe Owl OS as open source** or as MIT-licensed, or apply an open-source license to Owl OS itself.
 6. Use Owlsec or Owl OS names or logos in a way that suggests Owlsec endorses, or is the source of, a modified or third-party product.
 
-These restrictions apply to Owl OS and to Owlsec's components whose source is not yet published. They do not take away rights you have under third-party licenses or under the license of a published OwlSec tool (Sections 6 and 7).
+These restrictions apply to Owl OS. They do not take away rights you have under third-party licenses or under the license of a published OwlSec tool (Sections 6 and 7).
 
 ### 6. Third-party software
 
@@ -73,7 +73,7 @@ All 313 OwlSec tools have published source: 302 under the GNU GPL-3.0 and 11 (Py
 
 This Agreement does not replace the license of a published tool.
 
-Owl OS and Owlsec's components whose source is not published remain the copyright of Owlsec LLC, all rights reserved, and are covered by this Agreement.
+Owl OS remains the copyright of Owlsec LLC, all rights reserved, and is covered by this Agreement.
 
 ### 8. Authorized use only
 

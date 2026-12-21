@@ -999,7 +999,7 @@ paid engagements.
 ### What you may not do
 
 Sell Owl OS. Rebrand or modify the ISO and redistribute that copy as Owl OS.
-Reverse-engineer Owlsec's components whose source is not yet published.
+Reverse-engineer Owl OS itself.
 
 These restrictions apply to Owlsec's own work and to the compilation. They do not
 limit any right you already hold under the licence of any individual third-party
