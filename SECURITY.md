@@ -18,7 +18,7 @@ Include as much of the following as you can:
 - We acknowledge reports within 72 hours.
 - We aim to ship a fix or a mitigation within 30 days, and let you know when
   it is available.
-- We credit reporters who want to be named.
+- We credit reporters only with their explicit consent.
 
 ## Scope
 

@@ -4,23 +4,24 @@
   <img src="assets/owl-os-logo.png" alt="Owl OS logo" width="160"/>
 </p>
 
-<p align="center"><strong>Owl OS</strong> — free Debian-based cybersecurity OS with 275+ original offensive, defensive &amp; intelligence tools</p>
+<p align="center"><strong>Owl OS</strong> — a Debian-based cybersecurity OS available free of charge</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Price-Free-green?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Tools-275%2B-blue?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Website-owlsec.org-7b5ea7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Base-Debian-a80000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Price-Free-green?style=flat-square" alt="Free of charge"/>
+  <img src="https://img.shields.io/badge/ISO%20tools-275%2B-blue?style=flat-square" alt="275+ original tools in Owl OS 1.0"/>
+  <img src="https://img.shields.io/badge/OwlSec%20catalog-313-blue?style=flat-square" alt="313 open-source OwlSec tools"/>
+  <img src="https://img.shields.io/badge/Website-owlsec.org-7b5ea7?style=flat-square" alt="owlsec.org"/>
+  <img src="https://img.shields.io/badge/Base-Debian-a80000?style=flat-square" alt="Based on Debian"/>
 </p>
 
 ---
 
 ## Why Owl OS
 
-- **313 open-source tools, 275+ of them in the Owl OS 1.0 ISO** — recon, web, network, AD, cloud, forensics, hardening, wireless, crypto, OSINT and more
+- **Owl OS 1.0 Security Core** includes 275+ original OwlSec tools and 100+ industry-standard tools. The wider [OwlSec catalog](#tools) contains 313 open-source tools.
 - **Debian-based** — familiar apt workflow, stable base, easy to extend
 - **Offensive + defensive + intelligence** — one toolkit for red, blue and intel work
-- **Install anywhere** — use the ISO, or add the Owl apt repo on Debian/Ubuntu
+- **Installation** — use the ISO or try the APT repository on a dedicated Debian or Ubuntu test machine. Keep it off production systems.
 
 ---
 
@@ -179,7 +180,7 @@ GNOME Boxes: attach `owl.iso`, give the VM at least **4 GB RAM** and a
 
 ---
 
-## Install tools on any Debian/Ubuntu
+## Install tools on a Debian or Ubuntu test machine
 
 > **Do not add this repository to a production system.** It is built for Owl OS
 > and for test machines. See [TRUST.md](TRUST.md), section 8.
@@ -193,6 +194,7 @@ sudo apt update && sudo apt install owl-system
 ---
 
 ## Tools
+The following categories list all 313 published OwlSec tools. The selection in the Owl OS 1.0 ISO is smaller.
 
 ### Recon/Scanning (5)
 
@@ -286,7 +288,6 @@ sudo apt update && sudo apt install owl-system
 | [OSnmpdX](https://github.com/owlsecx/OSnmpdX) | Offline Net-SNMP agent configuration auditor: communities, SNMPv3 users, VACM views and extend scripts. |
 | [OSpecter](https://github.com/owlsecx/OSpecter) | Multi-mode port scanning, service fingerprinting, OS detection, CVE hints, scripted probes, network sweep. |
 | [OStamp](https://github.com/owlsecx/OStamp) | Service fingerprinting suite: port scanning, banner grabbing, TLS intelligence and OS fingerprinting. |
-| [OSpecter](https://github.com/owlsecx/OSpecter) | Tactical port scanner with fingerprinting, OS detection and TLS audit |
 | [OSurge](https://github.com/owlsecx/OSurge) | ICMP / TCP / UDP crafting, traceroute, latency measurement, firewall rule validation. |
 | [OSweep](https://github.com/owlsecx/OSweep) | Network host discovery and inventory toolkit that tracks which hosts are alive and what changed between sweeps. |
 | [OTelProbe](https://github.com/owlsecx/OTelProbe) | Telnet security audit suite for credential checks, banner grab and CVE probing. |
@@ -366,7 +367,6 @@ sudo apt update && sudo apt install owl-system
 | [OCarve](https://github.com/owlsecx/OCarve) | Signature-based file carving suite for disk images, memory dumps, network captures and raw binaries. |
 | [OCarveX](https://github.com/owlsecx/OCarveX) | File carving from binary streams — extract embedded files by magic signature, reconstruct fragmented data, generate. |
 | [OCloud](https://github.com/owlsecx/OCloud) | Cloud evidence collector for Google Takeout, iCloud, WhatsApp and photo exports. |
-| [OARPX](https://github.com/owlsecx/OARPX) | ARP spoof / MITM and DNS spoof suite with recon and live LAN monitor |
 | [OCtopus](https://github.com/owlsecx/OCtopus) | Tactical Traffic Dissector & Credential Hunter covering Version : 1.0. |
 | [ODeep](https://github.com/owlsecx/ODeep) | Digital forensics suite for carving, entropy, steganography, memory and timeline analysis. |
 | [ODisasm](https://github.com/owlsecx/ODisasm) | Offline multi-arch disassembler — x86/x64/ARM/AArch64 decode, semantics, syscalls, ATT&CK mapping and graded reports. |
@@ -573,20 +573,18 @@ sudo apt update && sudo apt install owl-system
 
 ## 🔓 Open Source — my progress
 
-I have published the source code of every OwlSec tool. Each one has
-its complete source published in its own repository under the **GNU GPL**,
-split into a clean multi-file project (three tools are a single file). Most tools also have a prebuilt
-binary in their GitHub release. I wrote these tools myself and I want anyone to be able to read them,
-build them and audit them.
+Each tool has its own public repository and licence. Of the 313 tools, 310
+are multi-file projects and three are single Python files. Most tools also
+have a prebuilt binary on their GitHub release page.
 
-**313 OwlSec tools** have their source published: **302 under the GNU GPL-3.0**
-(**63 written in Go** and **239 written in Python**), and
-**11 Python (Scapy-based) tools** under the
-**GNU GPL-2.0**.
+| Language | GPL-3.0 | GPL-2.0 | Total |
+| --- | ---: | ---: | ---: |
+| Go | 63 | 0 | 63 |
+| Python | 239 | 11 | 250 |
+| **Total** | **302** | **11** | **313** |
 
-> 📅 **Every OwlSec tool is now open source.**
-
-— Khaled.s.Haddad
+The 11 GPL-2.0 tools use Scapy. These licences cover the individual tools.
+The [Owl OS EULA](EULA.md) covers the distribution as a whole.
 
 ### Go (63)
 
@@ -934,7 +932,7 @@ Most are split into a Python package; ONetwatch, OTraceX and OVector are publish
 
 - Website: [https://owlsec.org](https://owlsec.org)
 - Email: info@owlsec.org
-- Security reports: team@owlsec.org
+- Security reports: email team@owlsec.org privately. See the [security policy](SECURITY.md).
 - X: [@owlsecx](https://x.com/owlsecx)
 - WhatsApp: [Owl OS channel](https://whatsapp.com/channel/0029VbCOxBDKwqSNPAJTrF44)
 
@@ -970,8 +968,8 @@ professional penetration-testing work.
 Owl OS is a **distribution**: a curated collection of software assembled onto one
 installable image. It is built on Debian GNU/Linux 12 ("bookworm"), and every
 Debian package it ships is redistributed **unmodified**, at the exact version
-published by the Debian project. Owlsec LLC has not patched or rebuilt a single
-GPL- or LGPL-licensed package.
+published by the Debian project. Owlsec LLC has not patched or rebuilt these
+Debian packages.
 
 The Owl desktop appearance is configuration only — theme selection,
 dconf/gsettings values, wallpapers, boot splash artwork and icon sets. No GPL
@@ -981,7 +979,7 @@ source code has been altered.
 
 | Component | Licence |
 |---|---|
-| Debian base, Cinnamon desktop, and all bundled third-party software | Their own original licences (GPL, LGPL, MIT, BSD, Apache and others), **unchanged**. Licence texts ship inside the ISO at `/usr/share/doc/<package>/copyright`. |
+| Debian base, Cinnamon desktop, and bundled third-party software | Each component retains its own licence. See the [package manifest](PACKAGE-MANIFEST.txt) for package versions and software installed under `/opt`. |
 | 302 OwlSec tools (63 Go, 239 Python) | **GPL-3.0** — full source published |
 | 11 OwlSec tools (Python, Scapy-based) | **GPL-2.0** — full source published |
 | Owl branding, artwork, documentation, and the compilation as a whole | © 2026 Owlsec LLC |
@@ -998,26 +996,33 @@ paid engagements.
 
 ### What you may not do
 
-Sell Owl OS. Rebrand or modify the ISO and redistribute that copy as Owl OS.
-Reverse-engineer Owl OS itself.
+Under [EULA section 5](EULA.md#5-what-you-may-not-do), restrictions include
+selling Owl OS, redistributing a modified ISO, distributing a derivative or
+rebranded operating system, and reverse engineering Owl OS itself subject
+to applicable law. See the EULA for the full terms and exceptions.
 
-These restrictions apply to Owlsec's own work and to the compilation. They do not
-limit any right you already hold under the licence of any individual third-party
-package included in Owl OS.
+These restrictions do not limit rights granted by the licences of individual
+OwlSec tools or third-party components (EULA sections 6 and 7).
 
 ### Source code for GPL and LGPL components
 
-Every GPL- and LGPL-licensed package in Owl OS is an unmodified Debian package,
-so its corresponding source code is publicly available at any time:
+For Debian packages, look up the exact version in the
+[package manifest](PACKAGE-MANIFEST.txt). With the matching Debian source
+repositories enabled, use the following command.
 
 ```bash
 apt-get source <package>=<version>
 ```
 
-Historical versions are kept in the Debian snapshot archive at
-<https://snapshot.debian.org/>. If you would rather receive the source from us
-directly, write to info@owlsec.org stating the release version and the package
-name and version, and we will supply it.
+For historical Debian versions, see <https://snapshot.debian.org/>.
+For Metasploit Framework and VSCodium, refer to the upstream projects
+listed in the manifest. Debian package licences are normally under
+`/usr/share/doc/<package>/copyright`. Software under `/opt` may ship
+licence files alongside the application, such as `/opt/ghidra/LICENSE`.
+
+See the [written offer](GPL-WRITTEN-OFFER.txt) for its scope and terms.
+For source requests, email info@owlsec.org with the Owl OS release,
+package name and version. For OwlSec tools, use the repositories below.
 
 ### Transparency for the OwlSec tools
 

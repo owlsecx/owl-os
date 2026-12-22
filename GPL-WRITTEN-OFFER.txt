@@ -8,7 +8,7 @@ General Public License (LGPL), and other free software licenses.
 STATEMENT OF NON-MODIFICATION
 ------------------------------
 Owlsec LLC has not modified the source code of any GPL- or LGPL-licensed
-package distributed in Owl OS. Every such package is redistributed in the
+package distributed in Owl OS. Each Debian package is redistributed in the
 exact binary form published by the Debian project, at the exact version
 recorded in the accompanying PACKAGE-MANIFEST.txt. Two packages in that
 manifest, metasploit-framework (from Rapid7) and codium (VSCodium), are
@@ -43,8 +43,7 @@ version as listed in PACKAGE-MANIFEST.txt.
 
 IMMEDIATE PUBLIC SOURCE ACCESS
 -------------------------------
-Because all packages are redistributed unmodified, the corresponding source
-code is also publicly available at any time, independently of this offer:
+For Debian packages, enable the matching Debian source repositories and run the following command.
 
     apt-get source <package>=<version>
 
@@ -55,8 +54,9 @@ The Debian snapshot archive retains every historical package version:
 
     https://snapshot.debian.org/
 
-License texts for all bundled software are included inside every Owl OS
-release at /usr/share/doc/<package>/copyright, as shipped by Debian.
+For Debian packages, look under /usr/share/doc/<package>/copyright.
+For applications installed separately under /opt, check the accompanying
+license files, such as /opt/ghidra/LICENSE. See PACKAGE-MANIFEST.txt.
 
 
 SCOPE OF THIS OFFER

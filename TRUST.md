@@ -5,7 +5,7 @@ of them is now published. The burden of proof is on us, not on you. This
 document is how we carry that burden: what is open, what is inside every tool,
 and how you can verify all of it yourself.
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ---
 
@@ -24,17 +24,20 @@ Last updated: 2026-12-21
 
 ## 2. What is open
 
-**Open / unmodified and fully traceable**
+**Distribution and third-party components**
 
 - The operating system base is Debian GNU/Linux 12 ("bookworm").
-- The Cinnamon desktop and every other Debian package is redistributed
+- The Cinnamon desktop and all other Debian packages are redistributed
   **unmodified**, at the exact version published by Debian. We have **not**
-  rebuilt or patched a single GPL-licensed package.
+  rebuilt or patched those Debian packages.
 - Branding is configuration only: theme names, dconf/gsettings values,
   wallpapers, boot splash artwork, icon sets. No GPL source code is altered.
-- Third-party tools bundled from the ecosystem (Metasploit, nmap, sqlmap,
-  Ghidra, aircrack-ng, bettercap and others) keep their own licenses, which
-  ship inside the ISO at `/usr/share/doc/<package>/copyright`.
+- Third-party software retains its own licences. Debian package notices
+  are normally in `/usr/share/doc/<package>/copyright`. Software installed
+  under `/opt` may include a licence alongside the application, for example
+  `/opt/ghidra/LICENSE`.
+- The [Owl OS EULA](EULA.md) covers the distribution as a whole. Sections
+  6 and 7 preserve the rights granted by each component's licence.
 
 **Published under the GNU GPL, with full source**
 
@@ -118,17 +121,15 @@ Behavioural verification works on any pre-built binary. We encourage it.
 
 ## 6. GPL and licence compliance
 
-- [`GPL-WRITTEN-OFFER.txt`](GPL-WRITTEN-OFFER.txt) — our formal three-year offer to supply the
-  corresponding source of any GPL/LGPL package in a release.
-- [`PACKAGE-MANIFEST.txt`](PACKAGE-MANIFEST.txt) — every Debian package in the release with its exact
-  version, so any source can be fetched directly from Debian.
-- Because all packages are unmodified, the corresponding source is also
-  permanently available from Debian:
-  `apt-get source <pkg>=<version>` or <https://snapshot.debian.org/>.
-- Our OwlSec tools are separate, independent programs distributed on the
-  same medium (mere aggregation under GPLv2 §2). 11 of them are built on Scapy,
-  which is GPL-2.0, and are released under GPL-2.0 for that reason. The
-  published source of each tool shows every library it uses.
+- See the [written offer](GPL-WRITTEN-OFFER.txt) for the scope and terms
+  of the three-year source offer for third-party software.
+- The [package manifest](PACKAGE-MANIFEST.txt) lists package versions,
+  identifies packages from Rapid7 and VSCodium, and describes software
+  installed separately under `/opt`.
+- For Debian packages, use `apt-get source <pkg>=<version>` with matching
+  source repositories enabled or consult <https://snapshot.debian.org/>.
+- For OwlSec tools, see the [tool catalog](README.md#tools). Each tool has
+  its own source repository and GNU GPL licence.
 
 If you believe we have a compliance problem, write to info@owlsec.org with the
 package and version. We will fix it or publish the source.
@@ -137,12 +138,13 @@ package and version. We will fix it or publish the source.
 
 ## 7. Reporting a vulnerability
 
-Email **team@owlsec.org**. Please include affected tool and version, steps
+Report privately to **team@owlsec.org**. See [SECURITY.md](SECURITY.md).
+Please include affected tool and version, steps
 to reproduce, and impact.
 
 - We acknowledge within **72 hours**.
 - We aim to ship a fix or a mitigation within **30 days**.
-- We will credit you unless you ask us not to.
+- We credit reporters only with their explicit consent.
 - Please do not disclose publicly until a fix is available.
 
 ---
