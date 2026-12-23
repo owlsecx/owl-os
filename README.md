@@ -28,13 +28,13 @@
 ## Download
 
 - **ISO:** [https://owlsec.org/downloads/owl.iso](https://owlsec.org/downloads/owl.iso)
-- **Size:** `owl.iso` — 9,900,664,832 bytes (9.22 GiB / 9.90 GB)
+- **Size:** `owl.iso` — 9,771,806,720 bytes (9.10 GiB / 9.77 GB)
 - **Download page:** [https://owlsec.org/download](https://owlsec.org/download)
-- **SHA256:** `e90433ce59f1326fec191424ccd19fa182ff139d83ace6475e4b2454f3d7c7de`
+- **SHA256:** `c9c060920fedbcaa2151db4a383912bb3efe3d0a2d6446c2b58e34c615a531df`
 
 ```bash
 # Verify the ISO (should print: owl.iso: OK)
-echo "e90433ce59f1326fec191424ccd19fa182ff139d83ace6475e4b2454f3d7c7de  owl.iso" | sha256sum -c -
+echo "c9c060920fedbcaa2151db4a383912bb3efe3d0a2d6446c2b58e34c615a531df  owl.iso" | sha256sum -c -
 ```
 
 ---
@@ -47,8 +47,8 @@ that signs the apt repository, so importing it once covers both.
 | | |
 |---|---|
 | File | `owl.iso` (Owl OS 1.0 "Athena") |
-| Size | 9,900,664,832 bytes (9.22 GiB) |
-| SHA256 | `e90433ce59f1326fec191424ccd19fa182ff139d83ace6475e4b2454f3d7c7de` |
+| Size | 9,771,806,720 bytes (9.10 GiB) |
+| SHA256 | `c9c060920fedbcaa2151db4a383912bb3efe3d0a2d6446c2b58e34c615a531df` |
 | Signing key | `00F5645ACE5D0436` |
 | Fingerprint | `22A8 E563 B2E6 4BF8 E121 A2FF 00F5 645A CE5D 0436` |
 
@@ -109,7 +109,7 @@ not use the image** — report it to team@owlsec.org.
 | Graphics | Any; Cinnamon falls back to software rendering | — |
 
 The installed system occupies about 18 GB. The rest of the 30 GB minimum is
-swap, logs, updates and working space. A live USB needs only the 9.22 GiB image
+swap, logs, updates and working space. A live USB needs only the 9.10 GiB image
 plus any persistence you choose.
 
 ---
