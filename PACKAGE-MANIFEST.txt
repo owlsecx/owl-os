@@ -1,33 +1,45 @@
 Owl OS — Debian Package Manifest
 =================================
 
-Generated : 2026-11-24T15:01:36Z
+Generated : 2026-12-23T11:08:22Z
 ISO       : owl.iso
-SHA256    : e90433ce59f1326fec191424ccd19fa182ff139d83ace6475e4b2454f3d7c7de
-Packages  : 2760
+SHA256    : c9c060920fedbcaa2151db4a383912bb3efe3d0a2d6446c2b58e34c615a531df
+Packages  : 2775
 
 Every package below is redistributed UNMODIFIED, at the exact version
-listed. Corresponding source:
+listed, except the Owl OS packages named below. Corresponding source:
     apt-get source <name>=<version>    |    https://snapshot.debian.org/
 
-Almost all of these packages come from Debian. Two of them are installed
-from their upstream projects' own apt repositories, not from Debian:
+Almost all of these packages come from Debian. These come from other
+projects' own apt repositories:
 
-    metasploit-framework   6.5.13~20261124055653~1rapid7-1
+    metasploit-framework   6.5.16~20261223055658.git.4.f84e52b~1rapid7-1
         from Rapid7 (https://docs.metasploit.com/), BSD-3-Clause
     codium                 1.143.17232
         VSCodium (https://vscodium.com/), MIT
+    zulucrypt-cli, zulucrypt-gui, libzulucrypt1   7.1.1-1
+    sirikali                                      1.8.6-1
+        from their developer's openSUSE Build Service repository
+        (home:obs_mhogomchungu)
 
-Both are redistributed unmodified, exactly as published by those projects.
+They are redistributed unmodified, exactly as published by those projects.
+
+These come from the Owl OS repository (https://owlsec.org/repo/):
+
+    owl-start              2.0.0
+        Start, written by Owlsec. Its Python source is in the package.
+    cinnamon-core          5.6.0+owl2
+        Debian's cinnamon-core 5.6.0, rebuilt by Owlsec. It adds a cleanup
+        step for an old Owl OS program and recommends owl-start.
 
 The ISO also contains third-party software that is not installed as a
 package and therefore does not appear in the list below. It lives under
 /opt, with launchers in /usr/local/bin:
 
     /opt/ghidra          Ghidra 12.1.2 (NSA), Apache-2.0
-    /opt/burpsuite.jar   Burp Suite Community Edition 2026.3.3 (PortSwigger),
+    /opt/burpsuite.jar   Burp Suite Community Edition, build 47134 (PortSwigger),
                          launched by /usr/local/bin/burpsuite
-    /opt/zaproxy         OWASP ZAP 2.17.0
+    /opt/zaproxy         OWASP ZAP 2.17.1
     /opt/exploitdb       Exploit Database / searchsploit
     /opt/jadx            jadx 1.5.7
     /opt/spiderfoot      SpiderFoot 4.0.0
@@ -62,7 +74,7 @@ amd64-microcode	3.20250311.1~deb12u1
 anacron	2.3-36
 ant	1.10.15-1~bpo12+1
 ant-optional	1.10.15-1~bpo12+1
-apache2-bin	2.4.71-1~deb12u1
+apache2-bin	2.4.72-1~deb12u1
 apg	2.2.3.dfsg.1-5+b2
 apparmor	3.0.8-3
 apt	2.6.2
@@ -97,17 +109,18 @@ binwalk	2.3.4+dfsg1-1
 bleachbit	4.4.2-1
 blt	2.5.3+dfsg-4.1
 blueman	2.3.5-2+b1
-bluez	5.66-1+deb12u2
+bluez	5.66-1+deb12u3
 bluez-firmware	1.2-9
-bluez-obexd	5.66-1+deb12u2
+bluez-obexd	5.66-1+deb12u3
 bluez-tools	2.0~20170911.0.7cb788c-4
 braa	0.82-7
+brutespray	1.8.1-1
 bsd-mailx	8.1.2-0.20220412cvs-1
-bsdextrautils	2.38.1-5+deb12u3
-bsdutils	1:2.38.1-5+deb12u3
+bsdextrautils	2.38.1-5+deb12u4
+bsdutils	1:2.38.1-5+deb12u4
 btrfs-progs	6.14-1~bpo12+1
 btscanner	2.1-9
-bubblewrap	0.8.0-2+deb12u1
+bubblewrap	0.12.0-1~deb12u1
 build-essential	12.9
 bully	1.4.00-2
 busybox	1:1.35.0-4+deb12u1+b1
@@ -129,7 +142,7 @@ cinnamon-common	5.6.8-1
 cinnamon-control-center	5.6.1-1
 cinnamon-control-center-data	5.6.1-1
 cinnamon-control-center-goa:amd64	5.6.1-1
-cinnamon-core	5.6.0
+cinnamon-core	5.6.0+owl2
 cinnamon-desktop-data	5.6.1-1
 cinnamon-l10n	5.6.1-2
 cinnamon-screensaver	5.6.3-1
@@ -171,13 +184,13 @@ curl	8.14.1-2+deb13u2~bpo13+1
 cutycapt	0.0~svn10-0.1+b2
 dahdi-firmware-nonfree	2.11.1.0.20170917-2
 dash	0.5.12-2
-dbus	1.14.10-1~deb12u1
-dbus-bin	1.14.10-1~deb12u1
-dbus-daemon	1.14.10-1~deb12u1
-dbus-session-bus-common	1.14.10-1~deb12u1
-dbus-system-bus-common	1.14.10-1~deb12u1
-dbus-user-session	1.14.10-1~deb12u1
-dbus-x11	1.14.10-1~deb12u1
+dbus	1.14.10-1~deb12u2
+dbus-bin	1.14.10-1~deb12u2
+dbus-daemon	1.14.10-1~deb12u2
+dbus-session-bus-common	1.14.10-1~deb12u2
+dbus-system-bus-common	1.14.10-1~deb12u2
+dbus-user-session	1.14.10-1~deb12u2
+dbus-x11	1.14.10-1~deb12u2
 dc3dd	7.2.646-6
 dcfldd	1.9-2
 dconf-gsettings-backend:amd64	0.40.0-4
@@ -216,7 +229,7 @@ duf	0.8.1-1+b6
 e2fsprogs	1.47.2-3~bpo12+1
 easy-rsa	3.1.0-1
 efibootmgr	17-2
-eject	2.38.1-5+deb12u3
+eject	2.38.1-5+deb12u4
 electrum	4.5.8+ds-5~bpo12+1
 emacsen-common	3.0.5
 enchant-2	2.3.3-2
@@ -238,7 +251,7 @@ extra-cmake-modules	5.103.0-1
 f2fs-tools	1.15.0-1
 fakeroot	1.31-1.2
 fcrackzip	1.0-11
-fdisk	2.38.1-5+deb12u3
+fdisk	2.38.1-5+deb12u4
 ffmpegthumbnailer	2.2.2+git20220218+dfsg-1+b1
 ffuf	1.1.0-1+b8
 file	1:5.44-3
@@ -248,7 +261,7 @@ firebird3.0-common	3.0.11.33637.ds4-2+deb12u1
 firebird3.0-common-doc	3.0.11.33637.ds4-2+deb12u1
 firebird3.0-server-core:amd64	3.0.11.33637.ds4-2+deb12u1
 firebird3.0-utils	3.0.11.33637.ds4-2+deb12u1
-firefox-esr	153.7.0esr-1~deb12u1
+firefox-esr	153.9.0esr-1~deb12u1
 firmware-amd-graphics	20250410-2~bpo12+1
 firmware-ast	20140808-7
 firmware-ath9k-htc	1.4.0-108-gd856466+dfsg1-1.3+deb12u1
@@ -421,7 +434,7 @@ gir1.2-pango-1.0:amd64	1.50.12+ds-1
 gir1.2-peas-1.0:amd64	1.34.0-1+b1
 gir1.2-polkit-1.0	122-3
 gir1.2-poppler-0.18:amd64	22.12.0-2+deb12u3
-gir1.2-rsvg-2.0:amd64	2.54.7+dfsg-1~deb12u1
+gir1.2-rsvg-2.0:amd64	2.54.7+dfsg-1~deb12u2
 gir1.2-soup-2.4:amd64	2.74.3-1+deb12u1
 gir1.2-soup-3.0:amd64	3.2.3-0+deb12u2
 gir1.2-timezonemap-1.0	0.4.6-3
@@ -481,12 +494,12 @@ graphviz	2.42.2-7+deb12u1
 grep	3.8-5
 grim	1.4.0+ds-2
 groff-base	1.22.4-10
-grub-common	2.12-1~bpo12+1
-grub-efi-amd64	2.12-1~bpo12+1
-grub-efi-amd64-bin	2.12-1~bpo12+1
-grub-efi-amd64-signed	1+2.12+1~bpo12+1
-grub-pc-bin	2.12-1~bpo12+1
-grub2-common	2.12-1~bpo12+1
+grub-common	2.06-13+deb12u2
+grub-efi-amd64	2.06-13+deb12u2
+grub-efi-amd64-bin	2.06-13+deb12u2
+grub-efi-amd64-signed	1+2.06+13+deb12u2
+grub-pc-bin	2.06-13+deb12u2
+grub2-common	2.06-13+deb12u2
 gsettings-desktop-schemas	43.0-1
 gsfonts	2:20200910-7
 gstreamer1.0-gl:amd64	1.22.0-3+deb12u7
@@ -507,6 +520,8 @@ gvfs-libs:amd64	1.50.3-1+deb12u1
 gzip	1.12-1
 hashcat	6.2.6+ds1-1+b1
 hashcat-data	6.2.6+ds1-1
+hcxdumptool	6.2.6-2
+hcxtools	6.2.7-2
 hdmi2usb-fx2-firmware	0.0.0~git20151225-3
 hdparm	9.65+ds-1
 helpdev	0.7.1-3
@@ -531,9 +546,9 @@ ieee-data	20220827.1
 ifupdown	0.8.41
 iio-sensor-proxy	3.0-2
 ike-scan	1.9.5-1+b1
-imagemagick	8:6.9.11.60+dfsg-1.6+deb12u15
-imagemagick-6-common	8:6.9.11.60+dfsg-1.6+deb12u15
-imagemagick-6.q16	8:6.9.11.60+dfsg-1.6+deb12u15
+imagemagick	8:6.9.11.60+dfsg-1.6+deb12u16
+imagemagick-6-common	8:6.9.11.60+dfsg-1.6+deb12u16
+imagemagick-6.q16	8:6.9.11.60+dfsg-1.6+deb12u16
 indi-dsi	0.4+20221223123028-1
 init	1.65.2+deb12u1
 init-system-helpers	1.65.2+deb12u1
@@ -552,6 +567,7 @@ iputils-ping	3:20221126-1+deb12u1
 ipython3	8.5.0-4
 isc-dhcp-client	4.4.3-P1-2
 isc-dhcp-common	4.4.3-P1-2
+isc-dhcp-server	4.4.3-P1-2
 iso-codes	4.15.0-1
 iso-flags-png-320x240	1.0.2-2
 isympy-common	1.11.1-1
@@ -667,7 +683,7 @@ libbdplus0:amd64	0.2.0-3
 libbfio1:amd64	20170123-6
 libbinutils:amd64	2.40-2
 libblas3:amd64	3.11.0-2
-libblkid1:amd64	2.38.1-5+deb12u3
+libblkid1:amd64	2.38.1-5+deb12u4
 libblockdev-crypto2:amd64	2.28-2+deb12u1
 libblockdev-fs2:amd64	2.28-2+deb12u1
 libblockdev-loop2:amd64	2.28-2+deb12u1
@@ -676,7 +692,7 @@ libblockdev-part2:amd64	2.28-2+deb12u1
 libblockdev-swap2:amd64	2.28-2+deb12u1
 libblockdev-utils2:amd64	2.28-2+deb12u1
 libblockdev2:amd64	2.28-2+deb12u1
-libbluetooth3:amd64	5.66-1+deb12u2
+libbluetooth3:amd64	5.66-1+deb12u3
 libbluray2:amd64	1:1.3.4-1
 libboost-dev:amd64	1.74.0.3
 libboost-filesystem1.74.0:amd64	1.74.0+ds1-21
@@ -698,14 +714,14 @@ libbsh-java	2.0b4-20
 libbson-1.0-0	1.23.1-1+deb12u3
 libbz2-1.0:amd64	1.0.8-5+b1
 libc-ares2:amd64	1.18.1-3
-libc-bin	2.36-9+deb12u14
-libc-dev-bin	2.36-9+deb12u14
-libc-devtools	2.36-9+deb12u14
-libc-l10n	2.36-9+deb12u14
-libc6:amd64	2.36-9+deb12u14
-libc6-dbg:amd64	2.36-9+deb12u14
-libc6-dev:amd64	2.36-9+deb12u14
-libc6-i386	2.36-9+deb12u14
+libc-bin	2.36-9+deb12u15
+libc-dev-bin	2.36-9+deb12u15
+libc-devtools	2.36-9+deb12u15
+libc-l10n	2.36-9+deb12u15
+libc6:amd64	2.36-9+deb12u15
+libc6-dbg:amd64	2.36-9+deb12u15
+libc6-dev:amd64	2.36-9+deb12u15
+libc6-i386	2.36-9+deb12u15
 libcaca0:amd64	0.99.beta20-3+deb12u1
 libcairo-gobject-perl	1.005-4
 libcairo-gobject2:amd64	1.16.0-7
@@ -781,7 +797,7 @@ libctf-nobfd0:amd64	2.40-2
 libctf0:amd64	2.40-2
 libctpl-data	0.3.4+dfsg-4
 libctpl2:amd64	0.3.4+dfsg-4
-libcups2:amd64	2.4.2-3+deb12u9
+libcups2:amd64	2.4.2-3+deb12u11
 libcurl3-gnutls:amd64	8.14.1-2+deb13u2~bpo13+1
 libcurl3-nss:amd64	7.88.1-10+deb12u15
 libcurl4:amd64	8.14.1-2+deb13u2~bpo13+1
@@ -795,14 +811,14 @@ libdav1d6:amd64	1.0.0-2+deb12u1
 libdazzle-1.0-0:amd64	3.44.0-1
 libdazzle-common	3.44.0-1
 libdb5.3:amd64	5.3.28+dfsg2-1
-libdbus-1-3:amd64	1.14.10-1~deb12u1
+libdbus-1-3:amd64	1.14.10-1~deb12u2
 libdbus-glib-1-2:amd64	0.112-3
 libdbusmenu-glib4:amd64	18.10.20180917~bzr492+repack1-3
 libdbusmenu-gtk3-4:amd64	18.10.20180917~bzr492+repack1-3
 libdbusmenu-qt5-2:amd64	0.9.3+16.04.20160218-2+b1
 libdc1394-25:amd64	2.2.6-4
 libdconf1:amd64	0.40.0-4
-libde265-0:amd64	1.0.11-1+deb12u3
+libde265-0:amd64	1.0.11-1+deb12u4
 libdebconfclient0:amd64	0.270
 libdebuginfod-common	0.192-4~bpo12+1
 libdebuginfod1:amd64	0.192-4~bpo12+1
@@ -847,7 +863,7 @@ libelf1:amd64	0.192-4~bpo12+1
 libenchant-2-2:amd64	2.3.3-2
 libencode-locale-perl	1.05-3
 libencode-perl:amd64	3.19-1+b1
-libeot0:amd64	0.01-5+b1
+libeot0:amd64	0.01-5+deb12u1
 libepoxy0:amd64	1.5.10-1
 libepubgen-0.1-1:amd64	0.1.1-1
 liberror-perl	0.17029-2
@@ -866,8 +882,8 @@ libexempi8:amd64	2.6.3-1
 libexif12:amd64	0.6.24-1+deb12u1
 libexo-2-0:amd64	4.18.0-1
 libexo-common	4.18.0-1
-libexpat1:amd64	2.5.0-1+deb12u5
-libexpat1-dev:amd64	2.5.0-1+deb12u5
+libexpat1:amd64	2.5.0-1+deb12u6
+libexpat1-dev:amd64	2.5.0-1+deb12u6
 libext2fs2:amd64	1.47.2-3~bpo12+1
 libexttextcat-2.0-0:amd64	3.4.5-1
 libexttextcat-data	3.4.5-1
@@ -879,7 +895,7 @@ libfbclient2:amd64	3.0.11.33637.ds4-2+deb12u1
 libfcgi-bin	2.4.2-2+deb12u1
 libfcgi-perl	0.82+ds-2
 libfcgi0ldbl:amd64	2.4.2-2+deb12u1
-libfdisk1:amd64	2.38.1-5+deb12u3
+libfdisk1:amd64	2.38.1-5+deb12u4
 libffado2:amd64	2.4.7-1
 libffi-dev:amd64	3.4.4-1
 libffi8:amd64	3.4.4-1
@@ -904,8 +920,8 @@ libfontenc1:amd64	1:1.1.4-1
 libfonts-java	1.1.6.dfsg2-1
 libformula-java	1.1.7.dfsg-3
 libfreehand-0.1-1	0.1.2-3
-libfreerdp-server2-2:amd64	2.11.7+dfsg1-6~deb12u1
-libfreerdp2-2:amd64	2.11.7+dfsg1-6~deb12u1
+libfreerdp-server2-2:amd64	2.11.7+dfsg1-6~deb12u2
+libfreerdp2-2:amd64	2.11.7+dfsg1-6~deb12u2
 libfreetype6:amd64	2.12.1+dfsg-5+deb12u4
 libfribidi0:amd64	1.0.8-2.1
 libfstrm0:amd64	0.6.1-1
@@ -1048,7 +1064,7 @@ libheif-plugin-x265:amd64	1.19.7-1~bpo12+1
 libheif1:amd64	1.19.7-1~bpo12+1
 libhfstospell11:amd64	0.5.3-1+b2
 libhogweed6:amd64	3.8.1-2
-libhsqldb1.8.0-java	1.8.0.10+dfsg-11+deb12u1
+libhsqldb1.8.0-java	1.8.0.10+dfsg-11+deb12u2
 libhtml-form-perl	6.11-1
 libhtml-format-perl	2.16-2
 libhtml-parser-perl:amd64	3.81-1+deb12u1
@@ -1364,9 +1380,9 @@ liblzo2-2:amd64	2.10-2
 libmad0:amd64	0.15.1b-10.1+b1
 libmagic-mgc	1:5.44-3
 libmagic1:amd64	1:5.44-3
-libmagickcore-6.q16-6:amd64	8:6.9.11.60+dfsg-1.6+deb12u15
-libmagickcore-6.q16-6-extra:amd64	8:6.9.11.60+dfsg-1.6+deb12u15
-libmagickwand-6.q16-6:amd64	8:6.9.11.60+dfsg-1.6+deb12u15
+libmagickcore-6.q16-6:amd64	8:6.9.11.60+dfsg-1.6+deb12u16
+libmagickcore-6.q16-6-extra:amd64	8:6.9.11.60+dfsg-1.6+deb12u16
+libmagickwand-6.q16-6:amd64	8:6.9.11.60+dfsg-1.6+deb12u16
 libmail-java	1.6.5-2
 libmailtools-perl	2.21-2
 libmalcontent-0-0:amd64	0.11.0-4
@@ -1395,7 +1411,7 @@ libmm-glib0:amd64	1.20.4-1
 libmnl0:amd64	1.0.4-3
 libmongoc-1.0-0	1.23.1-1+deb12u3
 libmongocrypt0:amd64	1.7.2-1
-libmount1:amd64	2.38.1-5+deb12u3
+libmount1:amd64	2.38.1-5+deb12u4
 libmousepad0:amd64	0.5.10-2
 libmozjs-78-0:amd64	78.15.0-7
 libmp3lame0:amd64	3.100-6
@@ -1497,11 +1513,11 @@ libp11-kit-dev:amd64	0.24.1-2
 libp11-kit0:amd64	0.24.1-2
 libpagemaker-0.0-0:amd64	0.0.4-1
 libpam-gnome-keyring:amd64	42.1-1+b2
-libpam-modules:amd64	1.5.2-6+deb12u2
-libpam-modules-bin	1.5.2-6+deb12u2
-libpam-runtime	1.5.2-6+deb12u2
+libpam-modules:amd64	1.5.2-6+deb12u3
+libpam-modules-bin	1.5.2-6+deb12u3
+libpam-runtime	1.5.2-6+deb12u3
 libpam-systemd:amd64	254.26-1~bpo12+1
-libpam0g:amd64	1.5.2-6+deb12u2
+libpam0g:amd64	1.5.2-6+deb12u3
 libpango-1.0-0:amd64	1.50.12+ds-1
 libpangocairo-1.0-0:amd64	1.50.12+ds-1
 libpangoft2-1.0-0:amd64	1.50.12+ds-1
@@ -1711,8 +1727,8 @@ librest-1.0-0:amd64	0.9.1-6+deb12u1
 librevenge-0.0-0:amd64	0.0.5-3
 librhino-java	1.7.14.1-0+deb12u1
 librist4:amd64	0.2.7+dfsg-1
-librsvg2-2:amd64	2.54.7+dfsg-1~deb12u1
-librsvg2-common:amd64	2.54.7+dfsg-1~deb12u1
+librsvg2-2:amd64	2.54.7+dfsg-1~deb12u2
+librsvg2-common:amd64	2.54.7+dfsg-1~deb12u2
 librtmp-dev:amd64	2.4+20151223.gitfa8646d.1-2+b2
 librtmp1:amd64	2.4+20151223.gitfa8646d.1-2+b2
 librubberband2:amd64	3.1.2+dfsg0-1
@@ -1758,7 +1774,7 @@ libsixel1:amd64	1.10.3-3
 libslang2:amd64	2.3.3-3
 libsm-dev:amd64	2:1.2.3-1
 libsm6:amd64	2:1.2.3-1
-libsmartcols1:amd64	2.38.1-5+deb12u3
+libsmartcols1:amd64	2.38.1-5+deb12u4
 libsmbclient:amd64	2:4.22.6+dfsg-0+deb13u1~bpo12+1
 libsmi2ldbl:amd64	0.4.8+dfsg2-16
 libsnapd-glib-2-1:amd64	1.63-5
@@ -1837,7 +1853,7 @@ libthai0:amd64	0.1.29-1
 libtheora0:amd64	1.1.1+dfsg.1-16.1+deb12u1
 libthunarx-3-0:amd64	4.18.4-1
 libtie-ixhash-perl	1.23-4
-libtiff6:amd64	4.5.0-6+deb12u4
+libtiff6:amd64	4.5.0-6+deb12u5
 libtimedate-perl	2.3300-2
 libtimezonemap-data	0.4.6-3
 libtimezonemap1:amd64	0.4.6-3
@@ -1892,7 +1908,7 @@ libusb-1.0-0:amd64	2:1.0.26-1
 libusbmuxd6:amd64	2.0.2-3
 libutempter0:amd64	1.2.1-3
 libutf8proc2:amd64	2.8.0-1
-libuuid1:amd64	2.38.1-5+deb12u3
+libuuid1:amd64	2.38.1-5+deb12u4
 libuv1:amd64	1.44.2-1+deb12u1
 libv4l-0:amd64	1.22.1-5+b2
 libv4lconvert0:amd64	1.22.1-5+b2
@@ -1905,7 +1921,7 @@ libvdpau-va-gl1:amd64	0.4.2-1+b1
 libvdpau1:amd64	1.5-2
 libvhdi1:amd64	20210425-1+b2
 libvidstab1.1:amd64	1.1.0-2+b1
-libvisio-0.1-1:amd64	0.1.7-1+b3
+libvisio-0.1-1:amd64	0.1.7-1+deb12u1
 libvisual-0.4-0:amd64	0.4.0-19
 libvlc-bin:amd64	3.0.24-0+deb12u1
 libvlc5:amd64	3.0.24-0+deb12u1
@@ -1941,7 +1957,7 @@ libwebpmux3:amd64	1.5.0-0.1~bpo12+1
 libwebrtc-audio-processing1:amd64	0.3-1+b1
 libwebsocket-api-java	1.1-2
 libwhisker2-perl	2.5-1.2
-libwinpr2-2:amd64	2.11.7+dfsg1-6~deb12u1
+libwinpr2-2:amd64	2.11.7+dfsg1-6~deb12u2
 libwireplumber-0.5-0:amd64	0.5.8-1~bpo12+1
 libwireshark-data	4.0.17-0+deb12u3
 libwireshark16:amd64	4.0.17-0+deb12u3
@@ -2070,8 +2086,8 @@ libzbar0:amd64	0.23.92-7+deb12u1
 libzimg2:amd64	3.0.4+ds1-1
 libzmf-0.0-0:amd64	0.0.2-1+b5
 libzmq5:amd64	4.3.4-6
-libzstd-dev:amd64	1.5.4+dfsg2-5
-libzstd1:amd64	1.5.4+dfsg2-5
+libzstd-dev:amd64	1.5.4+dfsg2-5+deb12u1
+libzstd1:amd64	1.5.4+dfsg2-5+deb12u1
 libzulucrypt1:amd64	7.1.1-1
 libzvbi-common	0.2.41-1+deb12u1
 libzvbi0:amd64	0.2.41-1+deb12u1
@@ -2079,6 +2095,9 @@ libzxcvbn0:amd64	2.5+dfsg-1
 libzxing2:amd64	1.4.0-3+b1
 lightdm	1.26.0-8+deb12u1
 lightdm-gtk-greeter	2.0.8-2+b1
+lighttpd	1.4.69-1
+lighttpd-mod-deflate	1.4.69-1
+lighttpd-mod-openssl	1.4.69-1
 linux-base	4.12.1~deb12u1
 linux-headers-6.12.95+deb12-amd64	6.12.95-1~bpo12+1
 linux-headers-6.12.95+deb12-common	6.12.95-1~bpo12+1
@@ -2100,9 +2119,9 @@ llvm-15-linker-tools	1:15.0.6-4+b1
 llvm-15-runtime	1:15.0.6-4+b1
 llvm-15-tools	1:15.0.6-4+b1
 lm-sensors	1:3.6.0-7.1
-locales	2.36-9+deb12u14
+locales	2.36-9+deb12u15
 locate	4.9.0-4
-login	1:4.13+dfsg1-1+deb12u2
+login	1:4.13.1+dfsg1-0+deb12u1
 logrotate	3.21.0-1
 logsave	1.47.2-3~bpo12+1
 lsb-release	12.0-1
@@ -2123,6 +2142,7 @@ mariadb-common	1:10.11.19-0+deb12u1
 masscan	2:1.3.2+ds1-1
 mat2	0.13.3-1
 mawk	1.3.4.20200120-3.1
+mdk4	4.2-3+b1
 media-player-info	24-2
 media-types	10.0.0
 medusa	2.2-7+b1
@@ -2136,14 +2156,14 @@ mesa-vdpau-drivers:amd64	25.0.7-2~bpo12+1
 mesa-vulkan-drivers:amd64	25.0.7-2~bpo12+1
 metacity-common	1:3.46.1-1
 metadata-cleaner	2.4.0+ds-1
-metasploit-framework	6.5.13~20261124055653~1rapid7-1
+metasploit-framework	6.5.16~20261223055658.git.4.f84e52b~1rapid7-1
 mime-support	3.66
 miredo	1.2.6-7.1+b2
 mitmproxy	8.1.1-2
 mobile-broadband-provider-info	20230416-1
 modemmanager	1.20.4-1
 mokutil	0.6.0-2
-mount	2.38.1-5+deb12u3
+mount	2.38.1-5+deb12u4
 mousepad	0.5.10-2
 mtd-utils	1:2.1.5-1
 muffin	5.6.4-1
@@ -2166,6 +2186,7 @@ neovim-runtime	0.7.2-7
 net-tools	2.10-0.1+deb12u2
 netbase	6.4
 netcat-openbsd	1.219-1
+netcat-traditional	1.10-47
 netdiscover	0.10-3
 netpbm	2:11.01.00-2
 nettle-dev:amd64	3.8.1-2
@@ -2197,14 +2218,15 @@ onionshare	2.6-5~deb12u1
 onionshare-cli	2.6-5~deb12u1
 openjdk-17-jre:amd64	17.0.21.1+2-1~deb12u1
 openjdk-17-jre-headless:amd64	17.0.21.1+2-1~deb12u1
-opensc	0.23.0-0.3+deb12u2
-opensc-pkcs11:amd64	0.23.0-0.3+deb12u2
+opensc	0.23.0-0.3+deb12u3
+opensc-pkcs11:amd64	0.23.0-0.3+deb12u3
 openssh-client	1:10.0p1-7~bpo12+1
 openssl	3.0.22-1~deb12u2
-openvpn	2.6.14-0+deb12u2
+openvpn	2.6.14-0+deb12u3
 ophcrack	3.8.0-3+b1
 ophcrack-cli	3.8.0-3+b1
 os-prober	1.81
+owl-start	2.0.0
 p0f	3.09b-3
 p11-kit	0.24.1-2
 p11-kit-modules:amd64	0.24.1-2
@@ -2214,8 +2236,8 @@ p7zip-rar	16.02+really25.00+ds-0+deb12u1
 pahole	1.24-4.1
 parsero	0.0+git20140929.e5b585a-6
 parted	3.5-3+deb12u1
-passwd	1:4.13+dfsg1-1+deb12u2
-patch	2.7.6-7
+passwd	1:4.13.1+dfsg1-0+deb12u1
+patch	2.7.6-7+deb12u1
 pavucontrol	5.0-2
 pci.ids	0.0~2023.04.11-1
 pciutils	1:3.9.0-4
@@ -2241,6 +2263,7 @@ plymouth-label	22.02.122-3
 plymouth-themes	22.02.122-3
 pocketsphinx-en-us	0.8+5prealpha+1-15
 pocl-opencl-icd:amd64	3.1-3+deb12u1
+policycoreutils	3.4-1
 policykit-1	122-3
 policykit-1-gnome	0.105-8
 polkitd	122-3
@@ -2559,7 +2582,7 @@ readline-common	8.2-1.3
 realmd	0.17.1-1
 reaver	1.6.6-0.1
 recon-ng	5.1.2-1
-rfkill	2.38.1-5+deb12u3
+rfkill	2.38.1-5+deb12u4
 rkhunter	1.4.6-11
 rpcsvc-proto	1.4.3-1
 rsync	3.5.0+ds1-0+deb12u1
@@ -2600,6 +2623,7 @@ sane-utils	1.2.1-2
 sbd	1.5.2-1
 seahorse	43.0-1
 sed	4.9-1+deb12u1
+selinux-utils	3.4-1+b6
 sensible-utils	0.0.17+nmu1
 sgml-base	1.31
 sgml-data	2.0.11+nmu1
@@ -2609,6 +2633,7 @@ shim-signed:amd64	1.51~1+deb12u1+16.1-2~deb12u1
 shim-signed-common	1.51~1+deb12u1+16.1-2~deb12u1
 shim-unsigned:amd64	16.1-2~deb12u1
 sipcrack	0.2-4+b1
+sipsak	0.9.8.1-1
 sipvicious	0.3.3-2
 sirikali	1.8.6-1
 sleuthkit	4.11.1+dfsg-1+b1
@@ -2619,6 +2644,7 @@ smbmap	1.8.2-2
 socat	1.8.0.0-4~bpo12+1
 sonnet-plugins:amd64	5.103.0-1
 sound-theme-freedesktop	0.8-2
+spawn-fcgi	1.6.4-2
 sqlitebrowser	3.12.2-1
 sqlmap	1.7.2-1
 squashfs-tools	1:4.5.1-1
@@ -2638,6 +2664,7 @@ systemd-dev	254.26-1~bpo12+1
 systemd-sysv	254.26-1~bpo12+1
 systemsettings	4:5.27.5-2
 sysvinit-utils	3.08-3~bpo12+2
+t50	5.8.7b-1
 tar	1.34+dfsg-1.2+deb12u1
 tasksel	3.73
 tasksel-data	3.73
@@ -2651,7 +2678,7 @@ testdisk	7.1-5+nmu1
 thunar	4.18.4-1
 thunar-data	4.18.4-1
 thunar-volman	4.18.0-1
-thunderbird	1:153.7.0esr-1~deb12u1
+thunderbird	1:153.9.0esr-1~deb12u1
 tilix	1.9.5-2
 tilix-common	1.9.5-2
 timeshift	22.11.2-1+deb12u1
@@ -2695,9 +2722,9 @@ usbmuxd	1.1.1-2+deb12u1
 usbutils	1:014-1+deb12u1
 user-setup	1.95
 usr-is-merged	37~deb12u1
-util-linux	2.38.1-5+deb12u3
-util-linux-extra	2.38.1-5+deb12u3
-uuid-runtime	2.38.1-5+deb12u3
+util-linux	2.38.1-5+deb12u4
+util-linux-extra	2.38.1-5+deb12u4
+uuid-runtime	2.38.1-5+deb12u4
 va-driver-all:amd64	2.17.0-1
 vdpau-driver-all:amd64	1.5-2
 vim	2:9.0.1378-2+deb12u2
@@ -2731,7 +2758,7 @@ wifite	2.6.6-1
 wig	0.6-2
 wireguard	1.0.20210914-1
 wireguard-tools	1.0.20210914-1+b1
-wireless-regdb	2026.05.30-1~deb12u1
+wireless-regdb	2026.09.03-1~deb12u1
 wireless-tools	30~pre9-14
 wireplumber	0.5.8-1~bpo12+1
 wireshark	4.0.17-0+deb12u3
@@ -2800,9 +2827,9 @@ zenity	3.44.0-1
 zenity-common	3.44.0-1
 zim	0.75.1-1
 zip	3.0-13+deb12u1
-zlib1g:amd64	1:1.2.13.dfsg-1
-zlib1g-dev:amd64	1:1.2.13.dfsg-1
-zstd	1.5.4+dfsg2-5
+zlib1g:amd64	1:1.2.13.dfsg-1+deb12u1
+zlib1g-dev:amd64	1:1.2.13.dfsg-1+deb12u1
+zstd	1.5.4+dfsg2-5+deb12u1
 zulucrypt-cli	7.1.1-1
 zulucrypt-gui	7.1.1-1
 zutty	0.14.0.20230218+dfsg1-1
