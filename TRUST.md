@@ -30,6 +30,8 @@ Last updated: 2026-12-22
 - The Cinnamon desktop and all other Debian packages are redistributed
   **unmodified**, at the exact version published by Debian. We have **not**
   rebuilt or patched those Debian packages.
+  - One exception: `cinnamon-core` (5.6.0+owl2) is rebuilt by Owlsec. It adds
+  a cleanup step for an old Owl OS program and recommends `owl-start`.
 - Branding is configuration only: theme names, dconf/gsettings values,
   wallpapers, boot splash artwork, icon sets. No GPL source code is altered.
 - Third-party software retains its own licences. Debian package notices
