@@ -147,8 +147,8 @@ sudo dd if=owl.iso of=/dev/rdiskN bs=4m
 Enter the boot menu at power-on — usually `F12`, `F10`, `F2`, `Esc` or `Del`,
 depending on the vendor — and select the USB device.
 
-If the USB does not appear, disable **Secure Boot** in firmware settings. Owl
-OS is not signed for Secure Boot.
+Owl OS boots with Secure Boot enabled via the Microsoft-signed shim and Debian-signed GRUB/kernel.
+If the USB does not appear, check your firmware boot order or UEFI/Secure Boot settings.
 
 ### 4. Log in to the live session
 
