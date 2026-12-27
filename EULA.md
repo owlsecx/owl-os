@@ -22,7 +22,7 @@ Owl OS **as a whole** — the compilation, the Owl branding and artwork, and the
 
 The OwlSec tools are separate programs. They are open source under the GNU GPL, and nothing in this Agreement restricts the rights that license grants you (Section 7).
 
-This does not change the license of the third-party software included in Owl OS. Owl OS is built on Debian GNU/Linux 12, and every Debian package it ships is redistributed **unmodified**, at the exact version published by the Debian project. Owlsec LLC has not patched or rebuilt any GPL- or LGPL-licensed package. Those packages keep their own licenses, and nothing in this Agreement restricts the rights those licenses grant you.
+This does not change the license of the third-party software included in Owl OS. Owl OS is built on Debian GNU/Linux 12, and every Debian package it ships is redistributed **unmodified**, at the exact version published by the Debian project. Owlsec LLC has not patched or rebuilt these packages, with one exception: `cinnamon-core` (5.6.0+owl2) is rebuilt by Owlsec. It adds a cleanup step for an old Owl OS program and recommends `owl-start`. Those packages keep their own licenses, and nothing in this Agreement restricts the rights those licenses grant you.
 
 "Free" in this Agreement means you do not pay Owlsec a license fee to use Owl OS. It does not mean that the source code is published or that you may treat Owl OS as open-source software.
 

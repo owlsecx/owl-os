@@ -16,6 +16,10 @@ installed from their upstream projects' own apt repositories rather than
 from Debian; they are likewise redistributed unmodified, and their source
 code is available from those projects.
 
+One Debian package, cinnamon-core (5.6.0+owl2), is rebuilt by Owlsec. It adds
+a cleanup step for an old Owl OS program and recommends owl-start. Its source
+is available from Owlsec on request under this offer.
+
 Desktop appearance ("Owl branding") is applied solely through configuration:
 theme selection, dconf/gsettings values, wallpapers, boot splash artwork and
 icon sets. No source code of any GPL-licensed program has been altered.

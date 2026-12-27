@@ -966,7 +966,8 @@ Owl OS is a **distribution**: a curated collection of software assembled onto on
 installable image. It is built on Debian GNU/Linux 12 ("bookworm"), and every
 Debian package it ships is redistributed **unmodified**, at the exact version
 published by the Debian project. Owlsec LLC has not patched or rebuilt these
-Debian packages.
+Debian packages, with one exception: `cinnamon-core` (5.6.0+owl2) is rebuilt by
+Owlsec. It adds a cleanup step for an old Owl OS program and recommends `owl-start`.
 
 The Owl desktop appearance is configuration only — theme selection,
 dconf/gsettings values, wallpapers, boot splash artwork and icon sets. No GPL
