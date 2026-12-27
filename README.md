@@ -83,11 +83,6 @@ signed our key — the same message appears for Debian, Kali and every other
 project. What matters is the line above it: `Good signature`, and that the
 fingerprint in step 2 matches the one published here.
 
-Step 4 should print `owl.iso: OK`.
-
-A `SHA512SUMS` file and its signature are published alongside, if you prefer
-SHA-512.
-
 ### Why the signature matters
 
 A checksum alone only proves the file downloaded without corruption. If this
