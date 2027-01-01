@@ -18,7 +18,7 @@
 
 ## Why Owl OS
 
-- **Owl OS 1.0 Security Core** includes 275+ original OwlSec tools and 100+ industry-standard tools. The wider [OwlSec catalog](#tools) contains 313 open-source tools.
+- **[OwlSec catalog](#tools):** 313 published open-source tools (302 GPL-3.0, 11 GPL-2.0; 63 Go, 250 Python); 275+ native tools ship in the Owl OS 1.0 ISO. The ISO also includes 100+ industry-standard tools.
 - **Debian-based** — familiar apt workflow, stable base, easy to extend
 - **Offensive + defensive + intelligence** — one toolkit for red, blue and intel work
 - **Installation** — use the ISO or try the APT repository on a dedicated Debian or Ubuntu test machine. Keep it off production systems.
@@ -191,7 +191,7 @@ sudo apt update && sudo apt install owl-system
 ---
 
 ## Tools
-The following categories list all 313 published OwlSec tools. The selection in the Owl OS 1.0 ISO is smaller.
+The following categories list all 313 published open-source tools (302 GPL-3.0, 11 GPL-2.0; 63 Go, 250 Python); 275+ native tools ship in the Owl OS 1.0 ISO.
 
 ### Recon/Scanning (5)
 
